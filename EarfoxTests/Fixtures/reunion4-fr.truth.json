@@ -1,0 +1,95 @@
+{
+ "source": "Voix de synthèse OpenAI (gpt-4o-mini-tts), générées pour les tests d'Earfox.",
+ "speakers": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "voices": {
+  "A": "ash",
+  "B": "shimmer",
+  "C": "verse",
+  "D": "nova"
+ },
+ "lines": [
+  {
+   "speaker": "A",
+   "start": 0.0,
+   "end": 6.1,
+   "text": "Bonjour tout le monde, on a quatre sujets, donc on va essayer d'être efficaces."
+  },
+  {
+   "speaker": "B",
+   "start": 6.52,
+   "end": 10.22,
+   "text": "Je peux commencer par le design, ce sera rapide."
+  },
+  {
+   "speaker": "B",
+   "start": 11.04,
+   "end": 15.79,
+   "text": "Les maquettes sont validées, il reste juste à intégrer les nouvelles couleurs."
+  },
+  {
+   "speaker": "C",
+   "start": 16.56,
+   "end": 23.96,
+   "text": "Côté serveur, la migration est terminée depuis hier soir, aucune erreur pendant la nuit."
+  },
+  {
+   "speaker": "D",
+   "start": 24.45,
+   "end": 30.25,
+   "text": "Super. Moi je m'occupe de la communication, j'ai besoin des captures d'écran avant vendredi."
+  },
+  {
+   "speaker": "A",
+   "start": 30.87,
+   "end": 35.12,
+   "text": "Camille, tu peux lui envoyer les captures demain ?"
+  },
+  {
+   "speaker": "B",
+   "start": 35.72,
+   "end": 37.32,
+   "text": "Pas de souci."
+  },
+  {
+   "speaker": "C",
+   "start": 38.03,
+   "end": 43.38,
+   "text": "J'ai une question sur les tests : on les lance avant ou après la mise en ligne ?"
+  },
+  {
+   "speaker": "D",
+   "start": 44.16,
+   "end": 49.51,
+   "text": "Avant, évidemment, sinon on risque de publier une version cassée."
+  },
+  {
+   "speaker": "A",
+   "start": 49.91,
+   "end": 55.16,
+   "text": "Je suis d'accord. Thomas, tu peux préparer ça pour jeudi ?"
+  },
+  {
+   "speaker": "C",
+   "start": 55.53,
+   "end": 57.93,
+   "text": "Oui, c'est noté."
+  },
+  {
+   "speaker": "D",
+   "start": 58.74,
+   "end": 62.19,
+   "text": "Et on garde le nom de version qu'on avait choisi ?"
+  },
+  {
+   "speaker": "A",
+   "start": 62.78,
+   "end": 66.28,
+   "text": "Oui, on le garde. Merci à tous."
+  }
+ ]
+}

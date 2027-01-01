@@ -1,0 +1,6408 @@
+{
+  "sourceLanguage" : "fr",
+  "strings" : {
+    "" : {
+      "shouldTranslate" : false
+    },
+    "%@ (%@)" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ (%2$@)"
+          }
+        }
+      },
+      "shouldTranslate" : false
+    },
+    "%@ (sur ton Mac)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ (on your Mac)"
+          }
+        }
+      }
+    },
+    "%@ :" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@:"
+          }
+        }
+      }
+    },
+    "%@ : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@: %2$@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ : %2$@"
+          }
+        }
+      }
+    },
+    "%@ démarre ou arrête aussi l'enregistrement, depuis n'importe quelle app." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ also starts or stops recording, from any app."
+          }
+        }
+      }
+    },
+    "%@ l'avait terminée le %@, mais elle n'avait pas pu être enregistrée. La reprendre ne coûte rien." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ finished it on %2$@, but it couldn't be saved. Resuming it costs nothing."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ l'avait terminée le %2$@, mais elle n'avait pas pu être enregistrée. La reprendre ne coûte rien."
+          }
+        }
+      }
+    },
+    "%@ n'a pas répondu à temps. Réessaie plus tard." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ didn't respond in time. Try again later."
+          }
+        }
+      }
+    },
+    "%@ n'est pas mono" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ isn't mono"
+          }
+        }
+      }
+    },
+    "%@ ne joue pas de son pour l'instant : Earfox l'enregistrera dès qu'il en jouera." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ isn't playing any sound right now. Earfox will record it as soon as it does."
+          }
+        }
+      }
+    },
+    "%@ ne propose pas de modèle de langage." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ doesn't offer a language model."
+          }
+        }
+      }
+    },
+    "%@ ne répond pas pour le moment. Réessaie plus tard." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ isn't responding right now. Try again later."
+          }
+        }
+      }
+    },
+    "%@ refuse la clé API. Vérifie-la dans Réglages › Clés API." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ rejected the API key. Check it in Settings › API Keys."
+          }
+        }
+      }
+    },
+    "%@ sur le disque" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ on disk"
+          }
+        }
+      }
+    },
+    "%@ à télécharger" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ to download"
+          }
+        }
+      }
+    },
+    "%@ — Clé manquante" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ — Missing Key"
+          }
+        }
+      }
+    },
+    "%@ — Indisponible" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ — Unavailable"
+          }
+        }
+      }
+    },
+    "%@ — N'est plus proposé" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ — No Longer Available"
+          }
+        }
+      }
+    },
+    "%@ → %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ → %2$@"
+          }
+        }
+      },
+      "shouldTranslate" : false
+    },
+    "%@. Clique pour l'utiliser." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@. Click to use it."
+          }
+        }
+      }
+    },
+    "%lld" : {
+      "shouldTranslate" : false
+    },
+    "%lld changement(s) dans le texte, surligné(s) en bleu" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld change in the text, highlighted in blue"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld changes in the text, highlighted in blue"
+                }
+              }
+            }
+          }
+        },
+        "fr" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld changement dans le texte, surligné en bleu"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld changements dans le texte, surlignés en bleu"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld enregistrements n'ont pas pu être récupérés" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld recording couldn't be recovered"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld recordings couldn't be recovered"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld mises en forme sont en cours" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld formattings are in progress"
+          }
+        }
+      }
+    },
+    "%lld mots d'écho retirés" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld echo word removed"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld echo words removed"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld mots retirés" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld word removed"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld words removed"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld passages n'ont pas pu être transcrits : clique sur leur pastille pour les écouter." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld passage couldn't be transcribed. Click its marker to listen to it."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld passages couldn't be transcribed. Click their markers to listen to them."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld passages ont changé depuis la mise en forme." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld passage has changed since formatting."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld passages have changed since formatting."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld relectures sont en cours" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld reviews are in progress"
+          }
+        }
+      }
+    },
+    "%lld sur 3" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld out of 3"
+          }
+        }
+      }
+    },
+    "%lld tours non relus" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld turn not reviewed"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld turns not reviewed"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld transcriptions sont en cours" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld transcriptions are in progress"
+          }
+        }
+      }
+    },
+    "%lld à vérifier" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld to check"
+          }
+        }
+      }
+    },
+    "%lld élément(s) ignoré(s) : ce n'était ni de l'audio ni de la vidéo." : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld item skipped: it wasn't audio or video."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld items skipped: they weren't audio or video."
+                }
+              }
+            }
+          }
+        },
+        "fr" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld élément ignoré : ce n'était ni de l'audio ni de la vidéo."
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld éléments ignorés : ce n'était ni de l'audio ni de la vidéo."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "1 (une seule personne)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 (just one person)"
+          }
+        }
+      }
+    },
+    "1 enregistrement n'a pas pu être récupéré" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 recording couldn't be recovered"
+          }
+        }
+      }
+    },
+    "1 mot d'écho retiré" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 echo word removed"
+          }
+        }
+      }
+    },
+    "1 mot retiré" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 word removed"
+          }
+        }
+      }
+    },
+    "1 tour non relu" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 turn not reviewed"
+          }
+        }
+      }
+    },
+    "7 derniers jours" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Previous 7 Days"
+          }
+        }
+      }
+    },
+    "99 langues" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "99 languages"
+          }
+        }
+      }
+    },
+    "Abandonner" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Discard"
+          }
+        }
+      }
+    },
+    "Abandonner cet enregistrement ?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Discard this recording?"
+          }
+        }
+      }
+    },
+    "Accepter" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accept"
+          }
+        }
+      }
+    },
+    "Accepter ajoute « %@ » au glossaire." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accepting adds “%@” to the glossary."
+          }
+        }
+      }
+    },
+    "Accès à ta clé %@ refusé par le Trousseau. Réessaie et choisis « Autoriser »." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keychain denied access to your %@ key. Try again and choose “Allow”."
+          }
+        }
+      }
+    },
+    "Actif" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Active"
+          }
+        }
+      }
+    },
+    "Active Apple Intelligence dans Réglages Système › Apple Intelligence et Siri." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turn on Apple Intelligence in System Settings › Apple Intelligence & Siri."
+          }
+        }
+      }
+    },
+    "Active le traitement de la voix de macOS (comme FaceTime), pour tout le Mac. Si un appel est en cours, rejoins-le à nouveau ; ton micro peut y être plus faible ou moins bien détecté." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turns on macOS voice processing (like FaceTime) for the whole Mac. If a call is in progress, rejoin it; your mic may sound quieter or be detected less well there."
+          }
+        }
+      }
+    },
+    "Activer…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turn On…"
+          }
+        }
+      }
+    },
+    "Afficher dans le Finder" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show in Finder"
+          }
+        }
+      }
+    },
+    "Afficher l'inspecteur (à vérifier, contexte, glossaire)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show Inspector (to check, context, glossary)"
+          }
+        }
+      }
+    },
+    "Afficher les pistes dans le Finder" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show Tracks in Finder"
+          }
+        }
+      }
+    },
+    "Aide la relecture à reconnaître les noms et les sujets. Pour la transcription, ajoute les noms au glossaire." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Helps the review recognize names and topics. For transcription, add names to the glossary."
+          }
+        }
+      }
+    },
+    "Ajoute ta clé %@ dans Réglages › Clés API." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add your %@ key in Settings › API Keys."
+          }
+        }
+      }
+    },
+    "Ajoute ta clé %@ dans les Réglages pour utiliser ce moteur." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add your %@ key in Settings to use this engine."
+          }
+        }
+      }
+    },
+    "Ajoute ta clé ElevenLabs dans Réglages › Clés API." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add your ElevenLabs key in Settings › API Keys."
+          }
+        }
+      }
+    },
+    "Ajoute ta clé OpenAI dans Réglages › Clés API." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add your OpenAI key in Settings › API Keys."
+          }
+        }
+      }
+    },
+    "Ajouter" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add"
+          }
+        }
+      }
+    },
+    "Ajouter la clé" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add Key"
+          }
+        }
+      }
+    },
+    "Ajouter un terme" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add Term"
+          }
+        }
+      }
+    },
+    "Ajouté au glossaire : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Added to glossary: %@"
+          }
+        }
+      }
+    },
+    "Ajouté en acceptant une proposition de la relecture" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Added by accepting a review suggestion"
+          }
+        }
+      }
+    },
+    "Allemand" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "German"
+          }
+        }
+      }
+    },
+    "Aller à cette proposition" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Go to This Suggestion"
+          }
+        }
+      }
+    },
+    "Anglais" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "English"
+          }
+        }
+      }
+    },
+    "Annulation d'écho" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Echo Cancellation"
+          }
+        }
+      }
+    },
+    "Annuler" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
+          }
+        }
+      }
+    },
+    "Annuler le téléchargement" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel Download"
+          }
+        }
+      }
+    },
+    "Annuler ma modification" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Undo My Edit"
+          }
+        }
+      }
+    },
+    "Aperçu" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preview"
+          }
+        }
+      }
+    },
+    "Aperçu sans ponctuation" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preview without punctuation"
+          }
+        }
+      }
+    },
+    "Appel" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Call"
+          }
+        }
+      }
+    },
+    "Appel du %@ à %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Call on %1$@ at %2$@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Appel du %1$@ à %2$@"
+          }
+        }
+      }
+    },
+    "Appel enregistré" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recorded call"
+          }
+        }
+      }
+    },
+    "Appel · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Call · %@"
+          }
+        }
+      }
+    },
+    "Appel · Tout le Mac" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Call · Entire Mac"
+          }
+        }
+      }
+    },
+    "Apple Intelligence" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple Intelligence"
+          }
+        }
+      }
+    },
+    "Apple Intelligence (sur ton Mac)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple Intelligence (on your Mac)"
+          }
+        }
+      }
+    },
+    "Apple Intelligence n'a pas pu répondre : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple Intelligence couldn't respond: %@"
+          }
+        }
+      }
+    },
+    "Apple Intelligence n'est pas disponible pour le moment." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple Intelligence isn't available right now."
+          }
+        }
+      }
+    },
+    "Apple Intelligence ne prend pas en charge la langue de cet enregistrement. Choisis un modèle en ligne." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple Intelligence doesn't support the language of this recording. Choose an online model."
+          }
+        }
+      }
+    },
+    "Après" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "After"
+          }
+        }
+      }
+    },
+    "Arrête-le pour le garder dans ta bibliothèque, puis Earfox quittera. Tu pourras le transcrire au prochain lancement." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop it to keep it in your library, then Earfox will quit. You can transcribe it next time you open Earfox."
+          }
+        }
+      }
+    },
+    "Arrêter" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop"
+          }
+        }
+      }
+    },
+    "Arrêter et enregistrer" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop and Save"
+          }
+        }
+      }
+    },
+    "Arrêter et garder l'enregistrement" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop and Save Recording"
+          }
+        }
+      }
+    },
+    "Arrêter et garder l'enregistrement (%@)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop and Save Recording (%@)"
+          }
+        }
+      }
+    },
+    "Attendre" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wait"
+          }
+        }
+      }
+    },
+    "Aucun" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "None"
+          }
+        }
+      }
+    },
+    "Aucun changement dans le texte" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No changes in the text"
+          }
+        }
+      }
+    },
+    "Aucun de ces éléments n'est un fichier audio ou vidéo." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "None of these items are audio or video files."
+          }
+        }
+      }
+    },
+    "Aucun enregistrement en cours." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No recording in progress."
+          }
+        }
+      }
+    },
+    "Aucun micro n'est disponible. Branche un micro ou choisis une entrée dans Réglages Système › Son." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No microphone is available. Connect one or choose an input in System Settings › Sound."
+          }
+        }
+      }
+    },
+    "Aucun son n'a été enregistré." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No sound was recorded."
+          }
+        }
+      }
+    },
+    "Aucune app ne joue de son pour l'instant" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No app is playing sound right now"
+          }
+        }
+      }
+    },
+    "Aucune parole détectée dans cet audio : il semble silencieux, ou ne contenir que du bruit ou de la musique." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No speech detected in this audio. It seems silent, or contains only noise or music."
+          }
+        }
+      }
+    },
+    "Audio ou vidéo : je m'occupe du reste." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Audio or video: I'll take care of the rest."
+          }
+        }
+      }
+    },
+    "Aujourd'hui" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Today"
+          }
+        }
+      }
+    },
+    "Auto" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auto"
+          }
+        }
+      }
+    },
+    "Autre…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Other…"
+          }
+        }
+      }
+    },
+    "Avancer de 5 s (→)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Forward 5 s (→)"
+          }
+        }
+      }
+    },
+    "Avant" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Before"
+          }
+        }
+      }
+    },
+    "Avec les corrections et les questions de la relecture" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "With the review's corrections and questions"
+          }
+        }
+      }
+    },
+    "Besoin de toi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Needs You"
+          }
+        }
+      }
+    },
+    "Bienvenue dans Earfox" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Welcome to Earfox"
+          }
+        }
+      }
+    },
+    "Bon et quatre fois moins cher" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Good, and four times cheaper"
+          }
+        }
+      }
+    },
+    "Brut" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Raw"
+          }
+        }
+      }
+    },
+    "Brute" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Raw"
+          }
+        }
+      }
+    },
+    "Ce Mac n'est pas compatible avec Apple Intelligence. Choisis un modèle en ligne." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This Mac doesn't support Apple Intelligence. Choose an online model."
+          }
+        }
+      }
+    },
+    "Ce dossier contient déjà un enregistrement." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This folder already contains a recording."
+          }
+        }
+      }
+    },
+    "Ce modèle n'est plus proposé, choisis-en un autre dans Réglages › Relecture." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This model is no longer available. Choose another one in Settings › Review."
+          }
+        }
+      }
+    },
+    "Ce passage n'a pas pu être transcrit. Clique pour l'écouter." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This passage couldn't be transcribed. Click to listen to it."
+          }
+        }
+      }
+    },
+    "Ce qui a été dit" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What was said"
+          }
+        }
+      }
+    },
+    "Ce raccourci est déjà pris par une autre app. Choisis-en un autre." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Another app is already using this shortcut. Choose a different one."
+          }
+        }
+      }
+    },
+    "Celles qui portent sur un passage retranscrit à l'identique seront reprises." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Those on a passage transcribed identically again will be carried over."
+          }
+        }
+      }
+    },
+    "Certains fichiers n'ont pas été importés" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Some files weren't imported"
+          }
+        }
+      }
+    },
+    "Ces fichiers n'ont pas pu être copiés : %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "These files couldn't be copied: %@."
+          }
+        }
+      }
+    },
+    "Cet audio dure %lld min : OpenAI en accepte %lld au plus par fichier. %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This audio is %1$lld min long. OpenAI accepts at most %2$lld min per file. %3$@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Cet audio dure %1$lld min : OpenAI en accepte %2$lld au plus par fichier. %3$@"
+          }
+        }
+      }
+    },
+    "Cet élément n'est ni un fichier audio ni une vidéo." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This item isn't an audio or video file."
+          }
+        }
+      }
+    },
+    "Changer ma réponse" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Change My Answer"
+          }
+        }
+      }
+    },
+    "Chargement des modèles…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Loading models…"
+          }
+        }
+      }
+    },
+    "Choisir" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose"
+          }
+        }
+      }
+    },
+    "Choisir dans Relecture" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose in Review"
+          }
+        }
+      }
+    },
+    "Choisis un enregistrement" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a recording"
+          }
+        }
+      }
+    },
+    "Choisis un moteur : rien ne part en ligne sans ton accord." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose an engine. Nothing goes online without your OK."
+          }
+        }
+      }
+    },
+    "Clique pour renommer" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Click to rename"
+          }
+        }
+      }
+    },
+    "Clique sur un speaker pour lui donner un nom (facultatif)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Click a speaker to give them a name (optional)."
+          }
+        }
+      }
+    },
+    "Clé %@ manquante" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Missing %@ key"
+          }
+        }
+      }
+    },
+    "Clé enregistrée" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Key saved"
+          }
+        }
+      }
+    },
+    "Clé manquante" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Missing Key"
+          }
+        }
+      }
+    },
+    "Clés API" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "API Keys"
+          }
+        }
+      }
+    },
+    "Colle ta clé ici" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste your key here"
+          }
+        }
+      }
+    },
+    "Connexion perdue avec %@. Vérifie ta connexion Internet et réessaie." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lost connection to %@. Check your internet connection and try again."
+          }
+        }
+      }
+    },
+    "Contexte" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Context"
+          }
+        }
+      }
+    },
+    "Continuer l'enregistrement" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continue Recording"
+          }
+        }
+      }
+    },
+    "Copier" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy"
+          }
+        }
+      }
+    },
+    "Copier le texte" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy Text"
+          }
+        }
+      }
+    },
+    "Copié dans le presse-papiers" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copied to clipboard"
+          }
+        }
+      }
+    },
+    "Correction gardée" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Correction kept"
+          }
+        }
+      }
+    },
+    "Corrige les mots mal entendus, puis ponctue le texte. Un seul modèle pour les deux." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fixes misheard words, then punctuates the text. One model does both."
+          }
+        }
+      }
+    },
+    "Corrigé automatiquement" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fixed automatically"
+          }
+        }
+      }
+    },
+    "De quoi ça parle ? Noms, sujets…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What's it about? Names, topics…"
+          }
+        }
+      }
+    },
+    "Donne-moi un enregistrement, je te le rends en texte,\navec le nom de chaque personne qui parle." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Give me a recording and I'll turn it into text,\nwith the name of each person speaking."
+          }
+        }
+      }
+    },
+    "Durée : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Duration: %@"
+          }
+        }
+      }
+    },
+    "Démarrage annulé" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start cancelled"
+          }
+        }
+      }
+    },
+    "Démarrer" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start"
+          }
+        }
+      }
+    },
+    "Démarrer ou arrêter" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start or Stop"
+          }
+        }
+      }
+    },
+    "Déplié" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Expanded"
+          }
+        }
+      }
+    },
+    "Détection automatique" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatic detection"
+          }
+        }
+      }
+    },
+    "Earfox" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Earfox"
+          }
+        }
+      }
+    },
+    "Earfox n'a pas accès au micro. Autorise-le dans Réglages Système › Confidentialité et sécurité › Micro, puis relance l'enregistrement." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Earfox doesn't have access to the microphone. Allow it in System Settings › Privacy & Security › Microphone, then start recording again."
+          }
+        }
+      }
+    },
+    "Earfox n'a pas pu capter le son du Mac. L'autorisation manque peut-être : vérifie dans Réglages Système › Confidentialité et sécurité › Enregistrement de l'écran et de l'audio système (rubrique « Audio du système uniquement »), puis relance l'enregistrement." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Earfox couldn't capture your Mac's sound. Permission may be missing: check System Settings › Privacy & Security › Screen & System Audio Recording (the “System Audio Recording Only” section), then start recording again."
+          }
+        }
+      }
+    },
+    "Earfox optimise le modèle pour la puce de ton Mac. Ça n'arrive qu'une fois." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Earfox is optimizing the model for your Mac's chip. This only happens once."
+          }
+        }
+      }
+    },
+    "Earfox, enregistrement en cours" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Earfox, recording"
+          }
+        }
+      }
+    },
+    "Earfox, finalisation en cours" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Earfox, finishing up"
+          }
+        }
+      }
+    },
+    "Effacer le nom" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clear Name"
+          }
+        }
+      }
+    },
+    "Elle active le traitement de la voix de macOS (comme FaceTime) pour tout le Mac, pas seulement pour Earfox. Si tu enregistres pendant un appel (Discord, Zoom, Meet…), rejoins l'appel à nouveau après le démarrage ; ton micro peut y être plus faible ou moins bien détecté." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "It turns on macOS voice processing (like FaceTime) for the whole Mac, not just Earfox. If you record during a call (Discord, Zoom, Meet…), rejoin the call after starting; your mic may sound quieter or be detected less well there."
+          }
+        }
+      }
+    },
+    "En appel, ta voix reçoit ce prénom dans la transcription. Tu peux toujours le changer ensuite." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "On calls, your voice gets this name in the transcript. You can always change it later."
+          }
+        }
+      }
+    },
+    "En attente d'une autre transcription locale…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Waiting for another local transcription…"
+          }
+        }
+      }
+    },
+    "En automatique, Earfox reconnaît la langue tout seul. Choisis-en une si l'audio est très court ou si la détection se trompe." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "On Auto, Earfox detects the language by itself. Choose one if the audio is very short or detection gets it wrong."
+          }
+        }
+      }
+    },
+    "En ligne" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Online"
+          }
+        }
+      }
+    },
+    "En ligne · gpt-4o-transcribe-diarize · 23 min max" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Online · gpt-4o-transcribe-diarize · 23 min max"
+          }
+        }
+      }
+    },
+    "En ligne · très précis · repère les rires" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Online · very accurate · picks up laughter"
+          }
+        }
+      }
+    },
+    "Enregistrement" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recording"
+          }
+        }
+      }
+    },
+    "Enregistrement arrêté" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recording stopped"
+          }
+        }
+      }
+    },
+    "Enregistrement démarré" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recording started"
+          }
+        }
+      }
+    },
+    "Enregistrement en cours" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recording"
+          }
+        }
+      }
+    },
+    "Enregistrement impossible" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Can't record"
+          }
+        }
+      }
+    },
+    "Enregistrer" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Record"
+          }
+        }
+      }
+    },
+    "Enregistrer cette transcription, sans rien renvoyer au service" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save this transcript without sending anything to the service again"
+          }
+        }
+      }
+    },
+    "Enregistrer un appel" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Record a Call"
+          }
+        }
+      }
+    },
+    "Enregistrer un appel ou une réunion" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Record a Call or Meeting"
+          }
+        }
+      }
+    },
+    "Enregistrer un appel ou une réunion (%@)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Record a Call or Meeting (%@)"
+          }
+        }
+      }
+    },
+    "Enregistrer une réunion" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Record a Meeting"
+          }
+        }
+      }
+    },
+    "Enregistrer…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save…"
+          }
+        }
+      }
+    },
+    "Entendu : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heard: %@"
+          }
+        }
+      }
+    },
+    "Entendu : « %@ »" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Heard: “%@”"
+          }
+        }
+      }
+    },
+    "Envoi de l'audio…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uploading audio…"
+          }
+        }
+      }
+    },
+    "Envoyé au moteur de transcription et au modèle de relecture pour bien écrire les noms." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sent to the transcription engine and the review model so names are spelled right."
+          }
+        }
+      }
+    },
+    "Erreur du service (%lld) : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Service error (%1$lld): %2$@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Erreur du service (%1$lld) : %2$@"
+          }
+        }
+      }
+    },
+    "Erreur du service (%lld)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Service error (%lld)."
+          }
+        }
+      }
+    },
+    "Espagnol" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spanish"
+          }
+        }
+      }
+    },
+    "Essaie ElevenLabs Scribe ou Whisper sur ton Mac." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Try ElevenLabs Scribe or Whisper on your Mac."
+          }
+        }
+      }
+    },
+    "Exporter" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Export"
+          }
+        }
+      }
+    },
+    "Exporter ou copier la transcription (⌘E)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Export or copy the transcript (⌘E)"
+          }
+        }
+      }
+    },
+    "Exporter…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Export…"
+          }
+        }
+      }
+    },
+    "Exporté : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exported: %@"
+          }
+        }
+      }
+    },
+    "Facultatif" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Optional"
+          }
+        }
+      }
+    },
+    "Facultatif : aide la relecture à reconnaître les noms et les sujets. Pour la transcription, ajoute les noms au glossaire." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Optional: helps the review recognize names and topics. For transcription, add names to the glossary."
+          }
+        }
+      }
+    },
+    "Faire relire la transcription par %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Have %@ review the transcript"
+          }
+        }
+      }
+    },
+    "Fermer" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close"
+          }
+        }
+      }
+    },
+    "Fermer (Échap)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close (Esc)"
+          }
+        }
+      }
+    },
+    "Fichier importé" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Imported file"
+          }
+        }
+      }
+    },
+    "Finalisation en cours" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finishing up"
+          }
+        }
+      }
+    },
+    "Finalisation…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finishing up…"
+          }
+        }
+      }
+    },
+    "Format" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Format"
+          }
+        }
+      }
+    },
+    "Français" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "French"
+          }
+        }
+      }
+    },
+    "Gardés : les « mmh » qui répondent et les interjections. Rien n'est reformulé." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kept: “mm-hmm” replies and interjections. Nothing is reworded."
+          }
+        }
+      }
+    },
+    "Glossaire" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glossary"
+          }
+        }
+      }
+    },
+    "Glossaire non enregistré : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glossary not saved: %@"
+          }
+        }
+      }
+    },
+    "Gratuit et privé, moins précis" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Free and private, less accurate"
+          }
+        }
+      }
+    },
+    "Gratuit et privé." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Free and private."
+          }
+        }
+      }
+    },
+    "Hier" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yesterday"
+          }
+        }
+      }
+    },
+    "Horodatages" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Timestamps"
+          }
+        }
+      }
+    },
+    "Identification des speakers…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Identifying speakers…"
+          }
+        }
+      }
+    },
+    "Ignorer" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dismiss"
+          }
+        }
+      }
+    },
+    "Import impossible" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Can't import"
+          }
+        }
+      }
+    },
+    "Importer" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import"
+          }
+        }
+      }
+    },
+    "Importer un fichier" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import a File"
+          }
+        }
+      }
+    },
+    "Importer un fichier audio ou vidéo (⌘O)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import an audio or video file (⌘O)"
+          }
+        }
+      }
+    },
+    "Importer un fichier audio…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import Audio File…"
+          }
+        }
+      }
+    },
+    "Impossible d'enregistrer la clé dans le Trousseau." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn't save the key to the Keychain."
+          }
+        }
+      }
+    },
+    "Impossible d'enregistrer la mise en forme : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn't save the formatting: %@"
+          }
+        }
+      }
+    },
+    "Impossible d'enregistrer la relecture : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn't save the review: %@"
+          }
+        }
+      }
+    },
+    "Impossible d'enregistrer le fichier : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn't save the file: %@"
+          }
+        }
+      }
+    },
+    "Impossible d'enregistrer ta décision : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn't save your decision: %@"
+          }
+        }
+      }
+    },
+    "Impossible d'enregistrer « %@ » : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn't save “%1$@”: %2$@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Impossible d'enregistrer « %1$@ » : %2$@"
+          }
+        }
+      }
+    },
+    "Impossible de lire l'audio : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn't read the audio: %@"
+          }
+        }
+      }
+    },
+    "Impossible de lire ta clé %@ dans le Trousseau (erreur %d)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn't read your %1$@ key from the Keychain (error %2$d)."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Impossible de lire ta clé %1$@ dans le Trousseau (erreur %2$d)."
+          }
+        }
+      }
+    },
+    "Impossible de mettre à la Corbeille" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn't move to Trash"
+          }
+        }
+      }
+    },
+    "Impossible de supprimer la clé du Trousseau." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn't delete the key from the Keychain."
+          }
+        }
+      }
+    },
+    "Impossible de trouver le serveur de %@. Vérifie ta connexion Internet." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Can't find the %@ server. Check your internet connection."
+          }
+        }
+      }
+    },
+    "Indisponible" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unavailable"
+          }
+        }
+      }
+    },
+    "Inspecteur" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inspector"
+          }
+        }
+      }
+    },
+    "Installé" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installed"
+          }
+        }
+      }
+    },
+    "Italien" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Italian"
+          }
+        }
+      }
+    },
+    "JSON" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "JSON"
+          }
+        }
+      }
+    },
+    "L'accès au micro est bloqué sur ce Mac (profil de gestion ou contrôle parental)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Microphone access is blocked on this Mac (management profile or parental controls)."
+          }
+        }
+      }
+    },
+    "L'appel" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The call"
+          }
+        }
+      }
+    },
+    "L'audio est envoyé au service choisi." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Audio is sent to the chosen service."
+          }
+        }
+      }
+    },
+    "L'audio est gardé ; il sera repris au prochain lancement d'Earfox." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The audio is kept. It will be picked up next time you open Earfox."
+          }
+        }
+      }
+    },
+    "L'audio et la transcription iront dans la Corbeille du Mac. Tu pourras les récupérer." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The audio and transcript will go to the Trash. You can get them back."
+          }
+        }
+      }
+    },
+    "L'enregistrement n'a pas pu démarrer" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recording couldn't start"
+          }
+        }
+      }
+    },
+    "L'enregistrement n'a pas pu être finalisé" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recording couldn't be finished"
+          }
+        }
+      }
+    },
+    "L'enregistrement n'a pas pu être finalisé : %@. Les fichiers bruts sont gardés et seront repris au prochain lancement." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The recording couldn't be finished: %@. The raw files are kept and will be picked up next time you open Earfox."
+          }
+        }
+      }
+    },
+    "L'enregistrement n'a pas pu être écrit sur le disque : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The recording couldn't be written to disk: %@"
+          }
+        }
+      }
+    },
+    "L'enregistrement n'a toujours pas pu être finalisé" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The recording still couldn't be finished"
+          }
+        }
+      }
+    },
+    "L'enregistrement n'est pas dans la bibliothèque d'Earfox." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The recording isn't in the Earfox library."
+          }
+        }
+      }
+    },
+    "L'enregistrement n'est pas finalisé : son fichier audio manque." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The recording isn't finished: its audio file is missing."
+          }
+        }
+      }
+    },
+    "L'enregistrement s'est arrêté" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recording stopped"
+          }
+        }
+      }
+    },
+    "La liste des modèles locaux n'a pas pu être chargée." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The list of local models couldn't be loaded."
+          }
+        }
+      }
+    },
+    "La mise en forme en cours sera annulée. L'audio et la transcription iront dans la Corbeille du Mac." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The formatting in progress will be cancelled. The audio and transcript will go to the Trash."
+          }
+        }
+      }
+    },
+    "La mise en forme n'a pas abouti : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Formatting didn't finish: %@"
+          }
+        }
+      }
+    },
+    "La mise en forme sera mise de côté (gardée dans le dossier)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The formatting will be set aside (kept in the folder)."
+          }
+        }
+      }
+    },
+    "La nouvelle transcription a échoué : %@ La précédente est conservée." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The new transcription failed: %@ The previous one is kept."
+          }
+        }
+      }
+    },
+    "La préparation a échoué : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preparation failed: %@"
+          }
+        }
+      }
+    },
+    "La relecture arrive après la transcription." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Review comes after transcription."
+          }
+        }
+      }
+    },
+    "La relecture en cours sera annulée. L'audio et la transcription iront dans la Corbeille du Mac." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The review in progress will be cancelled. The audio and transcript will go to the Trash."
+          }
+        }
+      }
+    },
+    "La relecture et la mise en forme en cours seront annulées. L'audio et la transcription iront dans la Corbeille du Mac." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The review and formatting in progress will be cancelled. The audio and transcript will go to the Trash."
+          }
+        }
+      }
+    },
+    "La relecture et la mise en forme seront mises de côté (gardées dans le dossier)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The review and formatting will be set aside (kept in the folder)."
+          }
+        }
+      }
+    },
+    "La relecture n'a pas abouti : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Review didn't finish: %@"
+          }
+        }
+      }
+    },
+    "La relecture sera mise de côté (gardée dans le dossier)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The review will be set aside (kept in the folder)."
+          }
+        }
+      }
+    },
+    "La réponse du modèle a été coupée avant la fin." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The model's response was cut off before the end."
+          }
+        }
+      }
+    },
+    "La transcription a échoué" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transcription failed"
+          }
+        }
+      }
+    },
+    "La transcription actuelle est gardée dans l'historique, rien n'est perdu." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The current transcript is kept in the history. Nothing is lost."
+          }
+        }
+      }
+    },
+    "La transcription de ton micro a échoué : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transcription of your microphone failed: %@"
+          }
+        }
+      }
+    },
+    "La transcription du son de l'appel a échoué : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transcription of the call audio failed: %@"
+          }
+        }
+      }
+    },
+    "La transcription en cours sera annulée. L'audio ira dans la Corbeille du Mac." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The transcription in progress will be cancelled. The audio will go to the Trash."
+          }
+        }
+      }
+    },
+    "La transcription locale a échoué : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Local transcription failed: %@"
+          }
+        }
+      }
+    },
+    "La transcription n'a pas pu être enregistrée (%@), ni sa copie de secours. Libère de la place sur le disque, puis relance-la." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The transcript couldn't be saved (%@), nor its backup copy. Free up disk space, then run it again."
+          }
+        }
+      }
+    },
+    "La transcription n'a pas pu être enregistrée (%@). Une copie de secours est gardée dans %@ : relance la transcription avec le même moteur pour la reprendre sans repayer." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The transcript couldn't be saved (%1$@). A backup copy is kept in %2$@: run the transcription again with the same engine to resume it without paying again."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "La transcription n'a pas pu être enregistrée (%1$@). Une copie de secours est gardée dans %2$@ : relance la transcription avec le même moteur pour la reprendre sans repayer."
+          }
+        }
+      }
+    },
+    "La transcription n'a pas pu être mise en place (%@). Elle est gardée dans %@ : relance la transcription avec le même moteur pour la reprendre sans repayer." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The transcript couldn't be put in place (%1$@). It's kept in %2$@: run the transcription again with the same engine to resume it without paying again."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "La transcription n'a pas pu être mise en place (%1$@). Elle est gardée dans %2$@ : relance la transcription avec le même moteur pour la reprendre sans repayer."
+          }
+        }
+      }
+    },
+    "La transcription retrouvée n'est plus là. Relance une transcription." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The recovered transcript is no longer there. Run a new transcription."
+          }
+        }
+      }
+    },
+    "Laisse-la désactivée au casque, et en général aussi sur haut-parleurs : l'écho éventuel est retiré à la transcription." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leave it off with headphones, and usually on speakers too: any echo is removed during transcription."
+          }
+        }
+      }
+    },
+    "Laisser tel quel" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leave As Is"
+          }
+        }
+      }
+    },
+    "Laissé tel quel" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Left as is"
+          }
+        }
+      }
+    },
+    "Langue" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Language"
+          }
+        }
+      }
+    },
+    "Langue de l'audio" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Audio language"
+          }
+        }
+      }
+    },
+    "Le Trousseau est verrouillé. Déverrouille ta session, puis réessaie." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The Keychain is locked. Unlock your session, then try again."
+          }
+        }
+      }
+    },
+    "Le contexte a changé depuis la relecture." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The context has changed since the review."
+          }
+        }
+      }
+    },
+    "Le fichier de la transcription est absent ou illisible. Tu peux relancer une transcription." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The transcript file is missing or unreadable. You can transcribe again."
+          }
+        }
+      }
+    },
+    "Le glossaire n'a pas pu être lu (%@) ; il ne sera pas modifié." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The glossary couldn't be read (%@), so it won't be changed."
+          }
+        }
+      }
+    },
+    "Le micro a aussi capté le son de l'appel : ces mots répétaient l'autre voix au même moment. Ils sont retirés de la transcription, rien n'est perdu : les pistes d'origine et leur transcription sont gardées dans le dossier « tracks » de l'enregistrement." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The microphone also picked up the call's sound: these words repeated the other voice at the same moment. They're removed from the transcript, but nothing is lost: the original tracks and their transcripts are kept in the recording's “tracks” folder."
+          }
+        }
+      }
+    },
+    "Le micro est resté muet pendant tout l'enregistrement. Vérifie qu'il n'est pas coupé et qu'Earfox y a accès." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The microphone stayed silent for the whole recording. Check that it isn't muted and that Earfox has access to it."
+          }
+        }
+      }
+    },
+    "Le micro et le son du Mac sont restés muets pendant tout l'enregistrement. Vérifie que ton micro n'est pas coupé et qu'Earfox a accès au micro et à l'audio du système." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The microphone and your Mac's sound stayed silent for the whole recording. Check that your microphone isn't muted and that Earfox has access to the microphone and system audio."
+          }
+        }
+      }
+    },
+    "Le micro n'a pas pu démarrer : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The microphone couldn't start: %@"
+          }
+        }
+      }
+    },
+    "Le micro répétait l'appel à ces moments : ces mots sont retirés. Les pistes d'origine sont gardées dans « tracks »." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The microphone echoed the call at these moments: those words are removed. The original tracks are kept in “tracks”."
+          }
+        }
+      }
+    },
+    "Le modèle %@ n'est pas téléchargé. Ouvre Réglages › Modèles." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The %@ model isn't downloaded. Open Settings › Models."
+          }
+        }
+      }
+    },
+    "Le modèle a refusé de relire ce passage." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The model declined to review this passage."
+          }
+        }
+      }
+    },
+    "Le modèle a sauté une partie du texte : ces passages gardent les règles fixes." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The model skipped part of the text. Those passages keep the fixed rules."
+          }
+        }
+      }
+    },
+    "Le modèle corrige les mots mal entendus (noms propres, jargon) sans jamais reformuler. Chaque changement reste visible et réversible." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The model fixes misheard words (names, jargon) without ever rewording. Every change stays visible and can be undone."
+          }
+        }
+      }
+    },
+    "Le modèle d'Apple Intelligence n'est pas encore prêt (téléchargement en cours). Réessaie dans un moment." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The Apple Intelligence model isn't ready yet (still downloading). Try again in a moment."
+          }
+        }
+      }
+    },
+    "Le modèle de la relecture ajoute la ponctuation et les paragraphes, sans changer un mot." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The review model adds punctuation and paragraphs without changing a word."
+          }
+        }
+      }
+    },
+    "Le modèle de relecture n'est pas prêt." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The review model isn't ready."
+          }
+        }
+      }
+    },
+    "Le modèle n'est pas prêt." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The model isn't ready."
+          }
+        }
+      }
+    },
+    "Le nom change partout dans la transcription." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The name changes everywhere in the transcript."
+          }
+        }
+      }
+    },
+    "Le plus fiable" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Most reliable"
+          }
+        }
+      }
+    },
+    "Le plus fiable chez OpenAI" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Most reliable from OpenAI"
+          }
+        }
+      }
+    },
+    "Le plus précis. Recommandé pour le français." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Most accurate. Recommended for French."
+          }
+        }
+      }
+    },
+    "Le plus puissant, plus cher" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Most powerful, more expensive"
+          }
+        }
+      }
+    },
+    "Le service a répondu %lld : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The service responded %1$lld: %2$@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Le service a répondu %1$lld : %2$@"
+          }
+        }
+      }
+    },
+    "Le son de l'appel est resté muet" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The call audio stayed silent"
+          }
+        }
+      }
+    },
+    "Le son du Mac n'a pas pu être capté : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your Mac's sound couldn't be captured: %@"
+          }
+        }
+      }
+    },
+    "Le son du Mac reste muet alors qu'une app semble jouer. Si c'est inattendu, Earfox n'a peut-être pas accès à l'audio du système : vérifie dans Réglages Système › Confidentialité et sécurité › Enregistrement de l'écran et de l'audio système (rubrique « Audio du système uniquement »)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your Mac's sound is still silent even though an app seems to be playing. If that's unexpected, Earfox may not have access to system audio: check System Settings › Privacy & Security › Screen & System Audio Recording (the “System Audio Recording Only” section)."
+          }
+        }
+      }
+    },
+    "Le suivant démarre juste après" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The next one starts right after"
+          }
+        }
+      }
+    },
+    "Le texte est envoyé au service choisi." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text is sent to the chosen service."
+          }
+        }
+      }
+    },
+    "Le téléchargement a expiré. Réessaie." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The download timed out. Try again."
+          }
+        }
+      }
+    },
+    "Lecture (espace)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Play (Space)"
+          }
+        }
+      }
+    },
+    "Lecture impossible : fichier audio introuvable" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Can't play: audio file not found"
+          }
+        }
+      }
+    },
+    "Lecture impossible : l'audio est illisible" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Can't play: the audio is unreadable"
+          }
+        }
+      }
+    },
+    "Les fichiers sont déjà là : seule la préparation pour ton Mac reste à faire." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The files are already here. It just needs to be prepared for your Mac."
+          }
+        }
+      }
+    },
+    "Les noms propres que tu valides pendant la relecture s'ajoutent ici tout seuls." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Names you confirm during review are added here automatically."
+          }
+        }
+      }
+    },
+    "Les réglages de mise en forme ont changé." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The formatting settings have changed."
+          }
+        }
+      }
+    },
+    "Les « euh » sont déjà retirés. Le modèle ajoute la ponctuation et les paragraphes." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The “um”s are already removed. The model adds punctuation and paragraphs."
+          }
+        }
+      }
+    },
+    "Leurs fichiers sont gardés tels quels." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Their files are kept as they are."
+          }
+        }
+      }
+    },
+    "Libre sur le disque : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Free on disk: %@"
+          }
+        }
+      }
+    },
+    "Local · privé · gratuit" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Local · private · free"
+          }
+        }
+      }
+    },
+    "Local · privé · gratuit · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Local · private · free · %@"
+          }
+        }
+      }
+    },
+    "Lâche ton fichier ici" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drop your file here"
+          }
+        }
+      }
+    },
+    "Maintiens ⌥ pour les voir en gris" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hold ⌥ to see them in gray"
+          }
+        }
+      }
+    },
+    "Mal entendu" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Misheard"
+          }
+        }
+      }
+    },
+    "Marche partout, même quand Earfox est en arrière-plan, et reprend le dernier mode choisi : Appel ou Présentiel. Pendant la finalisation, il démarre le suivant juste après." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Works everywhere, even when Earfox is in the background, and uses the last mode you chose: Call or In Person. While a recording is finishing up, it starts the next one right after."
+          }
+        }
+      }
+    },
+    "Markdown" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Markdown"
+          }
+        }
+      }
+    },
+    "Masquer" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hide"
+          }
+        }
+      }
+    },
+    "Masquer ce message" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hide This Message"
+          }
+        }
+      }
+    },
+    "Masquer l'inspecteur (à vérifier, contexte, glossaire)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hide Inspector (to check, context, glossary)"
+          }
+        }
+      }
+    },
+    "Mettre « %@ » à la Corbeille ?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Move “%@” to the Trash?"
+          }
+        }
+      }
+    },
+    "Mettre à jour" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Update"
+          }
+        }
+      }
+    },
+    "Mettre à la Corbeille" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Move to Trash"
+          }
+        }
+      }
+    },
+    "Micro" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Microphone"
+          }
+        }
+      }
+    },
+    "Micro + son du Mac" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Microphone + Mac sound"
+          }
+        }
+      }
+    },
+    "Micro momentanément indisponible (%@). Nouvelle tentative…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Microphone temporarily unavailable (%@). Trying again…"
+          }
+        }
+      }
+    },
+    "Micro reconnecté : l'enregistrement continue." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Microphone reconnected. Recording continues."
+          }
+        }
+      }
+    },
+    "Micro seul" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Microphone only"
+          }
+        }
+      }
+    },
+    "Mise en forme" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Formatting"
+          }
+        }
+      }
+    },
+    "Mise en forme…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Formatting…"
+          }
+        }
+      }
+    },
+    "Mise en forme… %lld %%" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Formatting… %lld%%"
+          }
+        }
+      }
+    },
+    "Modification non enregistrée" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edit not saved"
+          }
+        }
+      }
+    },
+    "Modifier" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edit"
+          }
+        }
+      }
+    },
+    "Modifier le glossaire dans les Réglages" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edit the glossary in Settings"
+          }
+        }
+      }
+    },
+    "Modifier le terme" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edit Term"
+          }
+        }
+      }
+    },
+    "Modifier…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edit…"
+          }
+        }
+      }
+    },
+    "Modifié par toi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edited by you"
+          }
+        }
+      }
+    },
+    "Modèle" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Model"
+          }
+        }
+      }
+    },
+    "Modèle d'Apple" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple's model"
+          }
+        }
+      }
+    },
+    "Modèles" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Models"
+          }
+        }
+      }
+    },
+    "Modèles : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Models: %@"
+          }
+        }
+      }
+    },
+    "Moments concernés" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Affected Moments"
+          }
+        }
+      }
+    },
+    "Moteur inconnu : %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unknown engine: %@."
+          }
+        }
+      }
+    },
+    "Moteur par défaut" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Default engine"
+          }
+        }
+      }
+    },
+    "Même compressé, cet audio pèse %@ : OpenAI accepte 25 Mo au plus. %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Even compressed, this audio is %1$@. OpenAI accepts 25 MB at most. %2$@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Même compressé, cet audio pèse %1$@ : OpenAI accepte 25 Mo au plus. %2$@"
+          }
+        }
+      }
+    },
+    "N'est plus proposé" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No longer available"
+          }
+        }
+      }
+    },
+    "Ne plus suivre la lecture" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stop following playback"
+          }
+        }
+      }
+    },
+    "Noms des speakers" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speaker names"
+          }
+        }
+      }
+    },
+    "Note" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Note"
+          }
+        }
+      }
+    },
+    "Nouveau terme" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New Term"
+          }
+        }
+      }
+    },
+    "Nouvel essai…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trying again…"
+          }
+        }
+      }
+    },
+    "Néerlandais" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dutch"
+          }
+        }
+      }
+    },
+    "OK" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        }
+      }
+    },
+    "Obtenir une clé" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Get a Key"
+          }
+        }
+      }
+    },
+    "OpenAI rencontre un problème, réessaie dans un moment." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OpenAI is having a problem. Try again in a moment."
+          }
+        }
+      }
+    },
+    "Original gardé" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Original kept"
+          }
+        }
+      }
+    },
+    "Oups, la transcription n'a pas marché" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oops, the transcription didn't work"
+          }
+        }
+      }
+    },
+    "Ouvrir Earfox" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Earfox"
+          }
+        }
+      }
+    },
+    "Ouvrir Réglages Système" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open System Settings"
+          }
+        }
+      }
+    },
+    "Ouvrir la suivante (⌘↩)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open the next one (⌘↩)"
+          }
+        }
+      }
+    },
+    "Ouvrir les Réglages" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Settings"
+          }
+        }
+      }
+    },
+    "Ouvrir les Réglages Système" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open System Settings"
+          }
+        }
+      }
+    },
+    "Par défaut" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Default"
+          }
+        }
+      }
+    },
+    "Parle %@ au total" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speaks %@ in total"
+          }
+        }
+      }
+    },
+    "Pas assez de place" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not enough space"
+          }
+        }
+      }
+    },
+    "Pas de connexion Internet. Vérifie ta connexion et réessaie." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No internet connection. Check your connection and try again."
+          }
+        }
+      }
+    },
+    "Pas de connexion internet : la préparation récupère aussi quelques fichiers. Réessaie une fois connecté." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No internet connection. Preparation also downloads a few files. Try again once you're connected."
+          }
+        }
+      }
+    },
+    "Pas de connexion internet." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No internet connection."
+          }
+        }
+      }
+    },
+    "Pas encore de relecture." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No review yet."
+          }
+        }
+      }
+    },
+    "Pas encore mis en forme : les « euh » sont retirés, sans la ponctuation du modèle." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not formatted yet: the “um”s are removed, without the model's punctuation."
+          }
+        }
+      }
+    },
+    "Pas encore transcrit" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not transcribed yet"
+          }
+        }
+      }
+    },
+    "Passage non transcrit · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Untranscribed passage · %@"
+          }
+        }
+      }
+    },
+    "Passage non transcrit, de %@ à %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Untranscribed passage, from %1$@ to %2$@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Passage non transcrit, de %1$@ à %2$@"
+          }
+        }
+      }
+    },
+    "Pause (espace)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pause (Space)"
+          }
+        }
+      }
+    },
+    "Plus ancien" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Older"
+          }
+        }
+      }
+    },
+    "Plus assez de place sur le disque pour préparer le modèle." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not enough disk space to prepare the model."
+          }
+        }
+      }
+    },
+    "Plus assez de place sur le disque." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not enough disk space."
+          }
+        }
+      }
+    },
+    "Plus d'options" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "More Options"
+          }
+        }
+      }
+    },
+    "Plus de crédit chez %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Out of credit with %@."
+          }
+        }
+      }
+    },
+    "Plus rapide, un peu moins précis." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Faster, a bit less accurate."
+          }
+        }
+      }
+    },
+    "Ponctuation et paragraphes par %@, le modèle de la relecture. Maintiens ⌥ dans la vue Propre pour voir les mots retirés." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punctuation and paragraphs by %@, the review model. Hold ⌥ in the Clean view to see removed words."
+          }
+        }
+      }
+    },
+    "Ponctuer avec %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punctuate with %@"
+          }
+        }
+      }
+    },
+    "Ponctué par %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punctuated by %@"
+          }
+        }
+      }
+    },
+    "Ponctué, en paragraphes, sans les « euh » (⌥ pour voir ce qui est retiré)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Punctuated, in paragraphs, without the “um”s (⌥ to see what's removed)"
+          }
+        }
+      }
+    },
+    "Portugais" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Portuguese"
+          }
+        }
+      }
+    },
+    "Position de lecture" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Playback position"
+          }
+        }
+      }
+    },
+    "Pour relire avec %@, ajoute ta clé %@ dans les Réglages." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To review with %1$@, add your %2$@ key in Settings."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Pour relire avec %1$@, ajoute ta clé %2$@ dans les Réglages."
+          }
+        }
+      }
+    },
+    "Presque aussi bon, plus rapide" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Almost as good, faster"
+          }
+        }
+      }
+    },
+    "Problème de connexion avec %@ : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connection problem with %1$@: %2$@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Problème de connexion avec %1$@ : %2$@"
+          }
+        }
+      }
+    },
+    "Proposition suivante à vérifier" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next suggestion to check"
+          }
+        }
+      }
+    },
+    "Proposition suivante à vérifier (⌘↩)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next suggestion to check (⌘↩)"
+          }
+        }
+      }
+    },
+    "Propre" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clean"
+          }
+        }
+      }
+    },
+    "Préparation de l'audio…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preparing audio…"
+          }
+        }
+      }
+    },
+    "Préparation pour ton Mac… quelques minutes" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preparing for your Mac… a few minutes"
+          }
+        }
+      }
+    },
+    "Préparation…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Preparing…"
+          }
+        }
+      }
+    },
+    "Présentiel" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In Person"
+          }
+        }
+      }
+    },
+    "Prêt à transcrire" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ready to transcribe"
+          }
+        }
+      }
+    },
+    "Prête" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ready"
+          }
+        }
+      }
+    },
+    "Qu'est-ce qui a été dit ici ?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What was said here?"
+          }
+        }
+      }
+    },
+    "Qualité" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quality"
+          }
+        }
+      }
+    },
+    "Qui est-ce ?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Who is this?"
+          }
+        }
+      }
+    },
+    "Quitter quand même" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quit Anyway"
+          }
+        }
+      }
+    },
+    "Raccourci" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shortcut"
+          }
+        }
+      }
+    },
+    "Rapide et économique" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fast and affordable"
+          }
+        }
+      }
+    },
+    "Rechercher" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Search"
+          }
+        }
+      }
+    },
+    "Recommandé" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recommended"
+          }
+        }
+      }
+    },
+    "Reconnaît qui parle. Nécessaire pour transcrire en local." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recognizes who's speaking. Required for local transcription."
+          }
+        }
+      }
+    },
+    "Reculer de 5 s (←)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Back 5 s (←)"
+          }
+        }
+      }
+    },
+    "Relancer" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Try Again"
+          }
+        }
+      }
+    },
+    "Relancer la relecture" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Review Again"
+          }
+        }
+      }
+    },
+    "Relecture" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Review"
+          }
+        }
+      }
+    },
+    "Relecture avec Claude" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Review with Claude"
+          }
+        }
+      }
+    },
+    "Relecture avec DeepSeek" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Review with DeepSeek"
+          }
+        }
+      }
+    },
+    "Relecture en cours…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reviewing…"
+          }
+        }
+      }
+    },
+    "Relecture et mise en forme" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Review and formatting"
+          }
+        }
+      }
+    },
+    "Relecture et mise en forme sur ton Mac, sans clé" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Review and formatting on your Mac, no key needed"
+          }
+        }
+      }
+    },
+    "Relecture incomplète : %lld tour(s) de parole non relu(s). %@ Relance la relecture pour tout relire." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Incomplete review: %#@turns@ %2$@ Run the review again to cover everything."
+          },
+          "substitutions" : {
+            "turns" : {
+              "argNum" : 1,
+              "formatSpecifier" : "lld",
+              "variations" : {
+                "plural" : {
+                  "one" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg turn wasn't reviewed."
+                    }
+                  },
+                  "other" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg turns weren't reviewed."
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Relecture incomplète : %#@turns@ %2$@ Relance la relecture pour tout relire."
+          },
+          "substitutions" : {
+            "turns" : {
+              "argNum" : 1,
+              "formatSpecifier" : "lld",
+              "variations" : {
+                "plural" : {
+                  "one" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg tour de parole non relu."
+                    }
+                  },
+                  "other" : {
+                    "stringUnit" : {
+                      "state" : "translated",
+                      "value" : "%arg tours de parole non relus."
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Relecture non enregistrée" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Review not saved"
+          }
+        }
+      }
+    },
+    "Relecture…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reviewing…"
+          }
+        }
+      }
+    },
+    "Relecture… %lld %%" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reviewing… %lld%%"
+          }
+        }
+      }
+    },
+    "Relire" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Review"
+          }
+        }
+      }
+    },
+    "Relire automatiquement après la transcription" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Review automatically after transcription"
+          }
+        }
+      }
+    },
+    "Relire avec le nouveau contexte" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Review with the New Context"
+          }
+        }
+      }
+    },
+    "Relire à nouveau" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Review Again"
+          }
+        }
+      }
+    },
+    "Relire à nouveau avec %@ ; tes décisions sont gardées" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Review again with %@. Your decisions are kept."
+          }
+        }
+      }
+    },
+    "Relu" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reviewed"
+          }
+        }
+      }
+    },
+    "Relu par %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reviewed by %@"
+          }
+        }
+      }
+    },
+    "Relue" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reviewed"
+          }
+        }
+      }
+    },
+    "Remplacer" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Replace"
+          }
+        }
+      }
+    },
+    "Renommer" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rename"
+          }
+        }
+      }
+    },
+    "Renommer ce speaker" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rename This Speaker"
+          }
+        }
+      }
+    },
+    "Replié" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Collapsed"
+          }
+        }
+      }
+    },
+    "Reprendre" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resume"
+          }
+        }
+      }
+    },
+    "Retenu" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chosen"
+          }
+        }
+      }
+    },
+    "Retire de ton micro le son qui sort des haut-parleurs, pour ne pas enregistrer l'appel deux fois." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Removes the sound coming from your speakers from your microphone, so the call isn't recorded twice."
+          }
+        }
+      }
+    },
+    "Retirer du glossaire" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove from Glossary"
+          }
+        }
+      }
+    },
+    "Retirer les tics de langage" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove verbal tics"
+          }
+        }
+      }
+    },
+    "Retirés : « euh », « hum » et les autres bruits d'hésitation." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Removed: “um”, “uh” and other hesitation sounds."
+          }
+        }
+      }
+    },
+    "Retirés : « euh », « hum » et les tics de langage." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Removed: “um”, “uh” and verbal tics."
+          }
+        }
+      }
+    },
+    "Retranscrire" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transcribe Again"
+          }
+        }
+      }
+    },
+    "Retranscrire…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transcribe Again…"
+          }
+        }
+      }
+    },
+    "Revenir à l'enregistrement en cours" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Back to Current Recording"
+          }
+        }
+      }
+    },
+    "Revenir à l'original" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Revert to Original"
+          }
+        }
+      }
+    },
+    "Rien n'a été enregistré" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nothing was recorded"
+          }
+        }
+      }
+    },
+    "Rien n'a été entendu" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nothing was heard"
+          }
+        }
+      }
+    },
+    "Rien ne sera gardé : le son enregistré jusqu'ici sera effacé." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nothing will be kept. The sound recorded so far will be erased."
+          }
+        }
+      }
+    },
+    "Rien pour l'instant. Les noms propres que tu valides pendant la relecture s'ajoutent ici tout seuls." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nothing yet. Names you confirm during review are added here automatically."
+          }
+        }
+      }
+    },
+    "Rien à mettre en forme : la transcription est vide." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nothing to format: the transcript is empty."
+          }
+        }
+      }
+    },
+    "Rien à relire : la transcription est vide." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nothing to review: the transcript is empty."
+          }
+        }
+      }
+    },
+    "Rien à vérifier : tout est relu." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nothing to check. Everything is reviewed."
+          }
+        }
+      }
+    },
+    "Réessayer" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Try Again"
+          }
+        }
+      }
+    },
+    "Réponse choisie" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Answer chosen"
+          }
+        }
+      }
+    },
+    "Réponse illisible du modèle (%@)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unreadable response from the model (%@)."
+          }
+        }
+      }
+    },
+    "Réponse inattendue du service : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unexpected response from the service: %@"
+          }
+        }
+      }
+    },
+    "Rétablir la correction" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restore Correction"
+          }
+        }
+      }
+    },
+    "Réunion" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meeting"
+          }
+        }
+      }
+    },
+    "Réunion du %@ à %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meeting on %1$@ at %2$@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Réunion du %1$@ à %2$@"
+          }
+        }
+      }
+    },
+    "Réunion enregistrée" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recorded meeting"
+          }
+        }
+      }
+    },
+    "Réécouter" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listen Again"
+          }
+        }
+      }
+    },
+    "Réécouter le passage" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listen to the passage again"
+          }
+        }
+      }
+    },
+    "Sans ponctuation" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No punctuation"
+          }
+        }
+      }
+    },
+    "Sans titre" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Untitled"
+          }
+        }
+      }
+    },
+    "Seul le son de l'appel a été enregistré. Vérifie que ton micro n'est pas coupé et qu'Earfox y a accès." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Only the call audio was recorded. Check that your microphone isn't muted and that Earfox has access to it."
+          }
+        }
+      }
+    },
+    "Seule ta voix a été enregistrée. Si l'appel avait du son, Earfox n'a peut-être pas accès à l'audio du système." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Only your voice was recorded. If the call had sound, Earfox may not have access to system audio."
+          }
+        }
+      }
+    },
+    "Si tu quittes maintenant, ce travail est perdu et il faudra le relancer. Attends la fin pour le garder." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "If you quit now, this work is lost and will have to be started again. Wait until it finishes to keep it."
+          }
+        }
+      }
+    },
+    "Si tu quittes maintenant, son résultat est perdu, alors que le service en ligne le facture peut-être déjà. Attends la fin pour le garder." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "If you quit now, its result is lost, even though the online service may already be charging for it. Wait until it finishes to keep it."
+          }
+        }
+      }
+    },
+    "Son de l'appel" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Call audio"
+          }
+        }
+      }
+    },
+    "Son du Mac momentanément indisponible (%@). Nouvelle tentative…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac sound temporarily unavailable (%@). Trying again…"
+          }
+        }
+      }
+    },
+    "Son du Mac reconnecté : l'enregistrement continue." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac sound reconnected. Recording continues."
+          }
+        }
+      }
+    },
+    "Sous-titres SRT" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SRT Subtitles"
+          }
+        }
+      }
+    },
+    "Sous-titres VTT" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "VTT Subtitles"
+          }
+        }
+      }
+    },
+    "Sous-titres WebVTT" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "WebVTT Subtitles"
+          }
+        }
+      }
+    },
+    "Speaker" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speaker"
+          }
+        }
+      }
+    },
+    "Speaker %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speaker %lld"
+          }
+        }
+      }
+    },
+    "Speakers" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speakers"
+          }
+        }
+      }
+    },
+    "Suggestion" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suggestion"
+          }
+        }
+      }
+    },
+    "Suggestion acceptée" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suggestion accepted"
+          }
+        }
+      }
+    },
+    "Suggestion ignorée" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suggestion dismissed"
+          }
+        }
+      }
+    },
+    "Suivante" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next"
+          }
+        }
+      }
+    },
+    "Suivre la lecture" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Follow playback"
+          }
+        }
+      }
+    },
+    "Suppression impossible : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn't delete: %@"
+          }
+        }
+      }
+    },
+    "Supprimer" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete"
+          }
+        }
+      }
+    },
+    "Supprimer %@ ?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete %@?"
+          }
+        }
+      }
+    },
+    "Supprimer la clé" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete Key"
+          }
+        }
+      }
+    },
+    "Supprimer la clé %@ ?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete the %@ key?"
+          }
+        }
+      }
+    },
+    "Supprimer le modèle" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete Model"
+          }
+        }
+      }
+    },
+    "Sur ton Mac" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "On Your Mac"
+          }
+        }
+      }
+    },
+    "Séparation des voix" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voice separation"
+          }
+        }
+      }
+    },
+    "Sépare les formes mal entendues par des virgules." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Separate misheard forms with commas."
+          }
+        }
+      }
+    },
+    "Ta décision de relecture et la mise en forme seront mises de côté (gardées dans le dossier). Elle sera reprise si son passage est retranscrit à l'identique." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your review decision and the formatting will be set aside (kept in the folder). The decision will be carried over if its passage is transcribed identically again."
+          }
+        }
+      }
+    },
+    "Ta décision de relecture sera mise de côté (gardée dans le dossier). Elle sera reprise si son passage est retranscrit à l'identique." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your review decision will be set aside (kept in the folder). It will be carried over if its passage is transcribed identically again."
+          }
+        }
+      }
+    },
+    "Tel que sorti du moteur, sans relecture" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Straight from the engine, not reviewed"
+          }
+        }
+      }
+    },
+    "Tel que sorti du moteur, sans relecture ni mise en forme." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Straight from the engine, without review or formatting."
+          }
+        }
+      }
+    },
+    "Terme" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Term"
+          }
+        }
+      }
+    },
+    "Termine l'installation de %@ dans Réglages › Modèles." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finish installing %@ in Settings › Models."
+          }
+        }
+      }
+    },
+    "Terminer l'installation" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finish Installing"
+          }
+        }
+      }
+    },
+    "Tes %lld décisions de relecture et la mise en forme seront mises de côté (gardées dans le dossier)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your %lld review decisions and the formatting will be set aside (kept in the folder)."
+          }
+        }
+      }
+    },
+    "Tes %lld décisions de relecture seront mises de côté (gardées dans le dossier)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your %lld review decisions will be set aside (kept in the folder)."
+          }
+        }
+      }
+    },
+    "Tes clés sont stockées dans le Trousseau de ton Mac. Elles ne sont envoyées qu'au service concerné." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your keys are stored in your Mac's Keychain. They're only sent to the service they belong to."
+          }
+        }
+      }
+    },
+    "Texte" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text"
+          }
+        }
+      }
+    },
+    "Texte brut copié" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Raw text copied"
+          }
+        }
+      }
+    },
+    "Texte propre copié" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clean text copied"
+          }
+        }
+      }
+    },
+    "Texte relu copié" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reviewed text copied"
+          }
+        }
+      }
+    },
+    "Titre" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Title"
+          }
+        }
+      }
+    },
+    "Toi" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You"
+          }
+        }
+      }
+    },
+    "Ton audio ne quitte jamais ta machine." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your audio never leaves your Mac."
+          }
+        }
+      }
+    },
+    "Ton micro est resté muet" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your microphone stayed silent"
+          }
+        }
+      }
+    },
+    "Ton prénom" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your first name"
+          }
+        }
+      }
+    },
+    "Ton texte" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your text"
+          }
+        }
+      }
+    },
+    "Tout est vérifié" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Everything is checked"
+          }
+        }
+      }
+    },
+    "Tout le Mac" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Entire Mac"
+          }
+        }
+      }
+    },
+    "Tout modifier…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edit All…"
+          }
+        }
+      }
+    },
+    "Toutes les langues" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All languages"
+          }
+        }
+      }
+    },
+    "Transcription" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transcription"
+          }
+        }
+      }
+    },
+    "Transcription avec Scribe" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transcription with Scribe"
+          }
+        }
+      }
+    },
+    "Transcription avec gpt-4o-transcribe-diarize et relecture avec GPT" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transcription with gpt-4o-transcribe-diarize and review with GPT"
+          }
+        }
+      }
+    },
+    "Transcription en cours" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transcribing"
+          }
+        }
+      }
+    },
+    "Transcription introuvable" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transcript not found"
+          }
+        }
+      }
+    },
+    "Transcription retrouvée" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recovered Transcript"
+          }
+        }
+      }
+    },
+    "Transcription…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transcribing…"
+          }
+        }
+      }
+    },
+    "Transcrire" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transcribe"
+          }
+        }
+      }
+    },
+    "Transcris d'abord cet enregistrement." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transcribe this recording first."
+          }
+        }
+      }
+    },
+    "Transcris-le avec ElevenLabs Scribe ou Whisper sur ton Mac." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transcribe it with ElevenLabs Scribe or Whisper on your Mac."
+          }
+        }
+      }
+    },
+    "Transforme la voix en texte et reconnaît qui parle." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turns speech into text and recognizes who's speaking."
+          }
+        }
+      }
+    },
+    "Trop de demandes d'un coup. Réessaie dans un instant." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Too many requests at once. Try again in a moment."
+          }
+        }
+      }
+    },
+    "Très léger, pour tester ou les petits Mac." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Very light, for testing or smaller Macs."
+          }
+        }
+      }
+    },
+    "Très économique" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Very affordable"
+          }
+        }
+      }
+    },
+    "Tu libéreras %@. Tu pourras le retélécharger quand tu veux." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This frees up %@. You can download it again anytime."
+          }
+        }
+      }
+    },
+    "Tu ne pourras plus utiliser %@ tant que tu n'auras pas remis une clé." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You won't be able to use %@ until you add a key again."
+          }
+        }
+      }
+    },
+    "Tu peux continuer à utiliser Earfox pendant ce temps." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You can keep using Earfox in the meantime."
+          }
+        }
+      }
+    },
+    "Tu pourras toujours en choisir un autre au moment de transcrire." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You can always choose another one when you transcribe."
+          }
+        }
+      }
+    },
+    "Télécharge un modèle Whisper dans Réglages › Modèles." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download a Whisper model in Settings › Models."
+          }
+        }
+      }
+    },
+    "Télécharge un modèle Whisper et « Séparation des voix » dans Réglages › Modèles." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download a Whisper model and “Voice separation” in Settings › Models."
+          }
+        }
+      }
+    },
+    "Télécharge « Séparation des voix » dans Réglages › Modèles." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download “Voice separation” in Settings › Models."
+          }
+        }
+      }
+    },
+    "Télécharger" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download"
+          }
+        }
+      }
+    },
+    "Télécharger un modèle" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download a Model"
+          }
+        }
+      }
+    },
+    "Téléchargé. Il reste à le préparer pour ton Mac (quelques minutes)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Downloaded. It still needs to be prepared for your Mac (a few minutes)."
+          }
+        }
+      }
+    },
+    "Un enregistrement est déjà en cours." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A recording is already in progress."
+          }
+        }
+      }
+    },
+    "Un enregistrement est en cours" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A recording is in progress"
+          }
+        }
+      }
+    },
+    "Un passage a changé depuis la mise en forme." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A passage has changed since formatting."
+          }
+        }
+      }
+    },
+    "Un passage n'a pas pu être transcrit : clique sur sa pastille pour l'écouter." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "One passage couldn't be transcribed. Click its marker to listen to it."
+          }
+        }
+      }
+    },
+    "Une hésitation suivie d'une vraie pause devient « … »." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A hesitation followed by a real pause becomes “…”."
+          }
+        }
+      }
+    },
+    "Une mise en forme est en cours" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Formatting is in progress"
+          }
+        }
+      }
+    },
+    "Une relecture est en cours" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A review is in progress"
+          }
+        }
+      }
+    },
+    "Une transcription est en cours" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A transcription is in progress"
+          }
+        }
+      }
+    },
+    "Une transcription locale est en cours. Attends qu'elle se termine pour supprimer un modèle." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A local transcription is in progress. Wait for it to finish before deleting a model."
+          }
+        }
+      }
+    },
+    "Utiliser" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Use"
+          }
+        }
+      }
+    },
+    "Utilisé" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In Use"
+          }
+        }
+      }
+    },
+    "Utilisé pour la relecture et la mise en forme" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Used for review and formatting"
+          }
+        }
+      }
+    },
+    "Valider" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Confirm"
+          }
+        }
+      }
+    },
+    "Version" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Version"
+          }
+        }
+      }
+    },
+    "Version du texte affichée" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text version shown"
+          }
+        }
+      }
+    },
+    "Vitesse" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speed"
+          }
+        }
+      }
+    },
+    "Vitesse de lecture" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Playback speed"
+          }
+        }
+      }
+    },
+    "Vue" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "View"
+          }
+        }
+      }
+    },
+    "Whisper n'a pu transcrire aucun passage (%@)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Whisper couldn't transcribe any passage (%@)."
+          }
+        }
+      }
+    },
+    "Whisper sur ton Mac" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Whisper on your Mac"
+          }
+        }
+      }
+    },
+    "[passage non transcrit %@–%@]" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "[untranscribed passage %1$@–%2$@]"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "[passage non transcrit %1$@–%2$@]"
+          }
+        }
+      }
+    },
+    "[passage non transcrit]" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "[untranscribed passage]"
+          }
+        }
+      }
+    },
+    "action.save" : {
+      "comment" : "Bouton : enregistrer (sauvegarder), pas « enregistrer un son »",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistrer"
+          }
+        }
+      }
+    },
+    "annulation d'écho indisponible (%@)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "echo cancellation unavailable (%@)"
+          }
+        }
+      }
+    },
+    "aucun JSON lisible" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "no readable JSON"
+          }
+        }
+      }
+    },
+    "audio trop court pour OpenAI (au moins 0,1 s de son)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "audio too short for OpenAI (at least 0.1 s of sound)."
+          }
+        }
+      }
+    },
+    "audio trop long pour OpenAI. %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "audio too long for OpenAI. %@"
+          }
+        }
+      }
+    },
+    "avec %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "with %@"
+          }
+        }
+      }
+    },
+    "clé ElevenLabs refusée. Vérifie-la dans Réglages › Clés API." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ElevenLabs key rejected. Check it in Settings › API Keys."
+          }
+        }
+      }
+    },
+    "clé OpenAI refusée. Vérifie-la dans Réglages › Clés API." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OpenAI key rejected. Check it in Settings › API Keys."
+          }
+        }
+      }
+    },
+    "compression AAC impossible." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AAC compression failed."
+          }
+        }
+      }
+    },
+    "conversion %lld Hz → %lld Hz impossible" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "can't convert %1$lld Hz → %2$lld Hz"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "conversion %1$lld Hz → %2$lld Hz impossible"
+          }
+        }
+      }
+    },
+    "crédits ElevenLabs insuffisants." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "not enough ElevenLabs credits."
+          }
+        }
+      }
+    },
+    "des fichiers du modèle manquent. Réessaie." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "some model files are missing. Try again."
+          }
+        }
+      }
+    },
+    "du coup, en fait, genre, tu vois…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "like, you know, I mean…"
+          }
+        }
+      }
+    },
+    "détails dans Earfox" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "details in Earfox"
+          }
+        }
+      }
+    },
+    "erreur Core Audio %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Core Audio error %@"
+          }
+        }
+      }
+    },
+    "et %lld autres" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "and %lld more"
+          }
+        }
+      }
+    },
+    "fichier trop long pour la transcription locale (plus de 4 h). Utilise Scribe." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "file too long for local transcription (over 4 h). Use Scribe."
+          }
+        }
+      }
+    },
+    "fichier trop lourd pour OpenAI (25 Mo au plus). %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "file too large for OpenAI (25 MB at most). %@"
+          }
+        }
+      }
+    },
+    "fin de réponse inattendue" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "unexpected end of response"
+          }
+        }
+      }
+    },
+    "fin de réponse inattendue (%@)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "unexpected end of response (%@)"
+          }
+        }
+      }
+    },
+    "format audio non pris en charge." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "audio format not supported."
+          }
+        }
+      }
+    },
+    "format audio refusé par OpenAI%@. Formats acceptés : mp3, m4a, wav, flac, ogg, webm, mp4." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "audio format rejected by OpenAI%@. Accepted formats: mp3, m4a, wav, flac, ogg, webm, mp4."
+          }
+        }
+      }
+    },
+    "format du son du Mac non pris en charge" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac sound format not supported"
+          }
+        }
+      }
+    },
+    "fréquence d'échantillonnage invalide (%lf Hz)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "invalid sample rate (%lf Hz)"
+          }
+        }
+      }
+    },
+    "impossible de charger Whisper (%@). Ferme quelques apps pour libérer de la mémoire, ou essaie un modèle plus léger dans Réglages › Modèles." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "couldn't load Whisper (%@). Quit a few apps to free up memory, or try a lighter model in Settings › Models."
+          }
+        }
+      }
+    },
+    "impossible de charger la séparation des voix (%@)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "couldn't load voice separation (%@)."
+          }
+        }
+      }
+    },
+    "impossible de créer %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "couldn't create %@"
+          }
+        }
+      }
+    },
+    "la copie compressée de l'audio est introuvable. Réessaie." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "the compressed copy of the audio can't be found. Try again."
+          }
+        }
+      }
+    },
+    "le fichier ne contient pas de piste audio." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "the file has no audio track."
+          }
+        }
+      }
+    },
+    "le suivant démarre juste après" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "the next one starts right after"
+          }
+        }
+      }
+    },
+    "le système n'a pas créé le périphérique d'enregistrement" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "the system didn't create the recording device"
+          }
+        }
+      }
+    },
+    "le système n'a pas créé le tap" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "the system didn't create the tap"
+          }
+        }
+      }
+    },
+    "ou glisse un fichier audio ou vidéo n'importe où dans la fenêtre" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "or drag an audio or video file anywhere in the window"
+          }
+        }
+      }
+    },
+    "paramètres de la séparation des voix illisibles." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "voice separation settings are unreadable."
+          }
+        }
+      }
+    },
+    "pas de réponse HTTP" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "no HTTP response"
+          }
+        }
+      }
+    },
+    "pas de réponse dans le JSON reçu" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "no response in the JSON received"
+          }
+        }
+      }
+    },
+    "plus de crédit sur ton compte OpenAI. Ajoute du crédit sur platform.openai.com (Billing)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "no credit left on your OpenAI account. Add credit at platform.openai.com (Billing)."
+          }
+        }
+      }
+    },
+    "relu en partie par %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "partly reviewed by %@"
+          }
+        }
+      }
+    },
+    "relu par %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "reviewed by %@"
+          }
+        }
+      }
+    },
+    "requête refusée par OpenAI : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "request rejected by OpenAI: %@"
+          }
+        }
+      }
+    },
+    "réponse interrompue avant la fin" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "response interrupted before the end"
+          }
+        }
+      }
+    },
+    "réponse vide" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "empty response"
+          }
+        }
+      }
+    },
+    "schéma JSON de la demande invalide" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "invalid request JSON schema"
+          }
+        }
+      }
+    },
+    "texte trop différent de la transcription" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "text too different from the transcript"
+          }
+        }
+      }
+    },
+    "trop de requêtes, réessaie dans un instant." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "too many requests, try again in a moment."
+          }
+        }
+      }
+    },
+    "« %@ » n'est plus proposé : la relecture et la mise en forme sont en pause. Choisis un autre modèle ci-dessous." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“%@” is no longer available: review and formatting are paused. Choose another model below."
+          }
+        }
+      }
+    },
+    "« %@ » ne contient pas de son lisible." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“%@” has no readable sound."
+          }
+        }
+      }
+    },
+    "·" : {
+      "shouldTranslate" : false
+    },
+    "À vérifier" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To Check"
+          }
+        }
+      }
+    },
+    "Échec du téléchargement : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Download failed: %@"
+          }
+        }
+      }
+    },
+    "Écho retiré" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Echo Removed"
+          }
+        }
+      }
+    },
+    "Écouter ce moment" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listen to This Moment"
+          }
+        }
+      }
+    },
+    "Écouter ce passage" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listen to This Passage"
+          }
+        }
+      }
+    },
+    "Écouter à partir d'ici" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listen from Here"
+          }
+        }
+      }
+    },
+    "écriture de %@ interrompue" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "writing %@ was interrupted"
+          }
+        }
+      }
+    },
+    "élevant l'abs, 11 labs" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "eleven labs, 11 labs"
+          }
+        }
+      }
+    },
+    "événement du flux illisible" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "unreadable stream event"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

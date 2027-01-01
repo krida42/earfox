@@ -1,0 +1,42 @@
+{
+  "sourceLanguage" : "fr",
+  "strings" : {
+    "NSAudioCaptureUsageDescription" : {
+      "comment" : "Demande d'accès à l'audio du système",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Earfox records your Mac's sound during calls to transcribe them."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Earfox enregistre le son de ton Mac pendant tes appels pour les transcrire."
+          }
+        }
+      }
+    },
+    "NSMicrophoneUsageDescription" : {
+      "comment" : "Demande d'accès au micro",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Earfox records your microphone during calls and meetings to transcribe them."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Earfox enregistre ton micro pendant tes appels et réunions pour les transcrire."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

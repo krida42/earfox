@@ -1,0 +1,47 @@
+{
+ "source": "Voix de synthèse OpenAI (gpt-4o-mini-tts), générées pour les tests d'Earfox.",
+ "speakers": [
+  "B"
+ ],
+ "voices": {
+  "B": "coral"
+ },
+ "lines": [
+  {
+   "speaker": "B",
+   "start": 0.0,
+   "end": 4.85,
+   "text": "Bonjour à tous, voici le point de la semaine sur le projet."
+  },
+  {
+   "speaker": "B",
+   "start": 5.27,
+   "end": 12.62,
+   "text": "Lundi, on a terminé la migration du serveur, et tout fonctionne correctement depuis."
+  },
+  {
+   "speaker": "B",
+   "start": 13.44,
+   "end": 22.94,
+   "text": "Mardi et mercredi, l'équipe a travaillé sur la nouvelle page d'accueil. Les maquettes sont validées, il reste à intégrer les icônes."
+  },
+  {
+   "speaker": "B",
+   "start": 23.71,
+   "end": 33.21,
+   "text": "Jeudi, on a eu un petit souci avec la facturation, deux clients ont reçu leur facture en double. C'est corrigé, et on les a prévenus."
+  },
+  {
+   "speaker": "B",
+   "start": 33.7,
+   "end": 41.45,
+   "text": "Pour la semaine prochaine, la priorité, c'est la sortie de la version deux point trois, prévue vendredi."
+  },
+  {
+   "speaker": "B",
+   "start": 42.07,
+   "end": 46.87,
+   "text": "Voilà, c'est tout pour moi. Merci et bonne fin de semaine."
+  }
+ ]
+}

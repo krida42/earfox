@@ -1,0 +1,31 @@
+{
+ "source": "Montage de deux voix de reunion4-fr (voix de synthèse OpenAI, gpt-4o-mini-tts), fait pour les tests d'Earfox.",
+ "speakers": [
+  "A",
+  "B"
+ ],
+ "voices": {
+  "A": "ash",
+  "B": "nova"
+ },
+ "lines": [
+  {
+   "speaker": "A",
+   "start": 0.0,
+   "end": 4.25,
+   "text": "Camille, tu peux lui envoyer les captures demain ?"
+  },
+  {
+   "speaker": "B",
+   "start": 4.67,
+   "end": 10.47,
+   "text": "Super. Moi je m'occupe de la communication, j'ai besoin des captures d'écran avant vendredi."
+  },
+  {
+   "speaker": "A",
+   "start": 11.29,
+   "end": 16.54,
+   "text": "Je suis d'accord. Thomas, tu peux préparer ça pour jeudi ?"
+  }
+ ]
+}

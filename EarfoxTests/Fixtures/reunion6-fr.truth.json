@@ -1,0 +1,123 @@
+{
+ "source": "Voix de synthèse OpenAI (gpt-4o-mini-tts), générées pour les tests d'Earfox.",
+ "speakers": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F"
+ ],
+ "voices": {
+  "A": "onyx",
+  "B": "nova",
+  "C": "echo",
+  "D": "coral",
+  "E": "ash",
+  "F": "shimmer"
+ },
+ "lines": [
+  {
+   "speaker": "A",
+   "start": 0.0,
+   "end": 4.85,
+   "text": "Merci d'être là. On a six sujets, donc on va essayer d'aller vite."
+  },
+  {
+   "speaker": "B",
+   "start": 5.27,
+   "end": 9.17,
+   "text": "Je commence par le design : les maquettes sont validées."
+  },
+  {
+   "speaker": "C",
+   "start": 9.99,
+   "end": 15.14,
+   "text": "Côté serveur, la migration est terminée depuis hier soir."
+  },
+  {
+   "speaker": "D",
+   "start": 15.91,
+   "end": 19.11,
+   "text": "Est-ce qu'on a eu des erreurs pendant la nuit ?"
+  },
+  {
+   "speaker": "C",
+   "start": 19.6,
+   "end": 21.8,
+   "text": "Aucune, tout est stable."
+  },
+  {
+   "speaker": "E",
+   "start": 22.42,
+   "end": 27.02,
+   "text": "Moi j'ai une inquiétude sur le budget du trimestre prochain."
+  },
+  {
+   "speaker": "F",
+   "start": 27.62,
+   "end": 31.52,
+   "text": "Oui, je l'ai vu aussi, on dépasse d'environ dix pour cent."
+  },
+  {
+   "speaker": "A",
+   "start": 32.23,
+   "end": 36.83,
+   "text": "D'accord. Vous pouvez préparer une proposition pour lundi, tous les deux ?"
+  },
+  {
+   "speaker": "E",
+   "start": 37.61,
+   "end": 41.01,
+   "text": "Pas de problème, on s'en occupe."
+  },
+  {
+   "speaker": "D",
+   "start": 41.41,
+   "end": 46.96,
+   "text": "Pour la communication, j'aurai besoin des captures d'écran avant vendredi."
+  },
+  {
+   "speaker": "B",
+   "start": 47.33,
+   "end": 49.98,
+   "text": "Je te les envoie demain matin."
+  },
+  {
+   "speaker": "F",
+   "start": 50.79,
+   "end": 55.59,
+   "text": "Et pour les clients, on les prévient quand de la nouvelle version ?"
+  },
+  {
+   "speaker": "A",
+   "start": 56.18,
+   "end": 59.88,
+   "text": "Une semaine avant la sortie, comme d'habitude."
+  },
+  {
+   "speaker": "C",
+   "start": 60.65,
+   "end": 65.05,
+   "text": "Je peux préparer le texte technique pour l'annonce."
+  },
+  {
+   "speaker": "E",
+   "start": 65.4,
+   "end": 69.55,
+   "text": "Bonne idée, je relirai la partie sur les prix."
+  },
+  {
+   "speaker": "D",
+   "start": 70.14,
+   "end": 74.49,
+   "text": "Parfait, je regroupe tout ça dans un seul document."
+  },
+  {
+   "speaker": "F",
+   "start": 75.24,
+   "end": 78.39,
+   "text": "Merci à tous, c'était efficace."
+  }
+ ]
+}
