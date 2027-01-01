@@ -255,11 +255,26 @@ nonisolated enum FormattingError: LocalizedError, Equatable {
     }
 }
 
-/// Réglages de la mise en forme (UserDefaults, utilisables avec @AppStorage). Le modèle et sa clé sont ceux de la
-/// relecture (`ReviewSettings.selectedModel`).
+/// Réglages de la mise en forme (UserDefaults, utilisables avec @AppStorage). Le modèle est celui de la relecture
+/// (`ReviewSettings.selectedModel`), sauf si un autre a été choisi.
 nonisolated enum FormattingSettings {
+    /// `LLMModel.id` du modèle choisi pour la mise en forme ; vide ou absent : le même que la relecture.
+    static let modelKey = "formatting.modelID"
     /// Retirer les tics lexicaux (faux par défaut).
     static let removeLexicalTicsKey = "formatting.removeLexicalTics"
+
+    static var selectedModel: LLMModel { selectedModel(in: .standard) }
+
+    /// Comme pour la relecture, un modèle retiré du catalogue n'est jamais remplacé en douce.
+    static func selectedModel(in defaults: UserDefaults) -> LLMModel {
+        selectedModel(id: defaults.string(forKey: modelKey) ?? "", reviewModel: ReviewSettings.selectedModel(in: defaults))
+    }
+
+    static func selectedModel(id: String, reviewModel: LLMModel) -> LLMModel {
+        let stored = id.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !stored.isEmpty else { return reviewModel }
+        return LLMCatalog.model(id: stored) ?? ReviewSettings.retiredModel(id: stored)
+    }
 
     static var options: FormattingOptions {
         FormattingOptions(removeLexicalTics: UserDefaults.standard.bool(forKey: removeLexicalTicsKey))

@@ -165,7 +165,7 @@ struct FormattingStatusContent: View {
             .buttonStyle(.borderless)
             .font(.callout.weight(.medium))
             .disabled(!canPunctuate)
-            .help("Le modèle de la relecture ajoute la ponctuation et les paragraphes, sans changer un mot.")
+            .help(String(localized: "\(model.displayName) ajoute la ponctuation et les paragraphes, sans changer un mot."))
             if !canPunctuate, let issue = status.readinessIssue {
                 Text(issue)
                     .font(.callout)

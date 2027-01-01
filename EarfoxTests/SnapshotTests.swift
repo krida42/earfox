@@ -307,6 +307,14 @@ struct SnapshotTests {
         Self.snapshotDefaults.set(SettingsView.Pane.review.rawValue, forKey: SettingsView.paneKey)
         try await capture(ReviewSettingsView(openPane: { _ in }), env: env, name: "27-reglages-mise-en-forme",
                           size: CGSize(width: 600, height: 640), appearance: .aqua)
+        // Relecture par un serveur local, mise en forme par Apple Intelligence.
+        Self.snapshotDefaults.set(LLMCatalog.localServerModelID, forKey: ReviewSettings.modelKey)
+        Self.snapshotDefaults.set(LLMCatalog.appleModelID, forKey: FormattingSettings.modelKey)
+        try await capture(ReviewSettingsView(openPane: { _ in }), env: env, name: "27b-reglages-serveur-local",
+                          size: CGSize(width: 600, height: 720), appearance: .aqua)
+        try await capture(ModelsSettingsView(), env: env, name: "28d-reglages-modeles-separes", size: CGSize(width: 620, height: 1500), appearance: .aqua)
+        Self.snapshotDefaults.removeObject(forKey: ReviewSettings.modelKey)
+        Self.snapshotDefaults.removeObject(forKey: FormattingSettings.modelKey)
         Self.snapshotDefaults.set(SettingsView.Pane.models.rawValue, forKey: SettingsView.paneKey)
         try await capture(SettingsView(), env: env, name: "28-reglages-modeles", size: CGSize(width: 660, height: 740), appearance: .aqua)
         try await capture(ModelsSettingsView(), env: env, name: "28b-reglages-modeles-volet", size: CGSize(width: 620, height: 1200), appearance: .aqua)

@@ -61,6 +61,16 @@
         }
       }
     },
+    "%@ ajoute la ponctuation et les paragraphes, sans changer un mot." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ adds punctuation and paragraphs without changing a word."
+          }
+        }
+      }
+    },
     "%@ l'avait terminée le %@, mais elle n'avait pas pu être enregistrée. La reprendre ne coûte rien." : {
       "localizations" : {
         "en" : {
@@ -1495,6 +1505,16 @@
         }
       }
     },
+    "Comme la relecture" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Same as review"
+          }
+        }
+      }
+    },
     "Connexion perdue avec %@. Vérifie ta connexion Internet et réessaie." : {
       "localizations" : {
         "en" : {
@@ -1565,12 +1585,12 @@
         }
       }
     },
-    "Corrige les mots mal entendus, puis ponctue le texte. Un seul modèle pour les deux." : {
+    "Corrige les mots mal entendus, puis ponctue le texte." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fixes misheard words, then punctuates the text. One model does both."
+            "value" : "Fixes misheard words, then punctuates the text."
           }
         }
       }
@@ -3155,16 +3175,6 @@
         }
       }
     },
-    "Le modèle de la relecture ajoute la ponctuation et les paragraphes, sans changer un mot." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The review model adds punctuation and paragraphs without changing a word."
-          }
-        }
-      }
-    },
     "Le modèle de relecture n'est pas prêt." : {
       "localizations" : {
         "en" : {
@@ -4133,12 +4143,12 @@
         }
       }
     },
-    "Ponctuation et paragraphes par %@, le modèle de la relecture. Maintiens ⌥ dans la vue Propre pour voir les mots retirés." : {
+    "Ponctuation et paragraphes par %@. Maintiens ⌥ dans la vue Propre pour voir les mots retirés." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Punctuation and paragraphs by %@, the review model. Hold ⌥ in the Clean view to see removed words."
+            "value" : "Punctuation and paragraphs by %@. Hold ⌥ in the Clean view to see removed words."
           }
         }
       }
@@ -5921,6 +5931,26 @@
         }
       }
     },
+    "Utilisé pour la mise en forme. Clique pour l'utiliser aussi pour la relecture." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Used for formatting. Click to use it for review too."
+          }
+        }
+      }
+    },
+    "Utilisé pour la relecture" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Used for review"
+          }
+        }
+      }
+    },
     "Utilisé pour la relecture et la mise en forme" : {
       "localizations" : {
         "en" : {
@@ -6496,6 +6526,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "too many requests, try again in a moment."
+          }
+        }
+      }
+    },
+    "« %@ » n'est plus proposé : la relecture est en pause. Choisis un autre modèle ci-dessous." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“%@” is no longer available: review is paused. Choose another model below."
           }
         }
       }

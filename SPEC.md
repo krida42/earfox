@@ -95,7 +95,7 @@ Whisper can stop before the end, return nothing at all, switch language from one
 - **Kept by default**: verbal tics ("du coup", "en fait", "like", "you know") and interjections. A setting removes the tics.
 - **Non-verbal sounds**: [laughter], [sigh]… when the engine detects them (Scribe does).
 - **Guard**: word-by-word comparison with the reviewed version; only allowed removals get through.
-- **Model**: the same as for the review (same key). Without it, formatting uses the fixed rules alone, and says so.
+- **Model**: the same as for the review by default; Settings › Review can set another one (for example an online or local model for the review and Apple Intelligence for the punctuation). Without a model that is ready, formatting uses the fixed rules alone, and says so.
 - **Three views: Raw / Reviewed / Clean**; in Clean, holding ⌥ shows the removed words in gray where they were.
 
 ## Stack

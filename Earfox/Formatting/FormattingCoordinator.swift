@@ -3,9 +3,9 @@ import Foundation
 import Observation
 
 /// Ce dont la mise en forme a besoin hors de l'app : modèle choisi, clés API, clients LLM, options. Remplacé dans
-/// les tests. Le modèle et sa clé sont ceux de la relecture.
+/// les tests. Le modèle est celui de la relecture, sauf réglage contraire.
 struct FormattingServices {
-    var selectedModel: () -> LLMModel = { ReviewSettings.selectedModel }
+    var selectedModel: () -> LLMModel = { FormattingSettings.selectedModel }
     var hasKey: (APIProvider) -> Bool = { APIKeyStore.hasKey(for: $0) }
     /// État d'un modèle sans clé, sur le Mac (Apple Intelligence prête ou non).
     var localReadiness: (APIProvider) -> LLMReadiness = { LLMCatalog.localReadiness(for: $0) }
@@ -107,7 +107,7 @@ final class FormattingCoordinator {
         if let activationObserver { NotificationCenter.default.removeObserver(activationObserver) }
     }
 
-    /// Modèle de la relecture, repris pour la ponctuation.
+    /// Modèle qui ajoute la ponctuation : celui de la relecture, sauf réglage contraire.
     var selectedModel: LLMModel {
         _ = keysRevision
         return services.selectedModel()

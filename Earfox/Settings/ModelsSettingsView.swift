@@ -42,7 +42,7 @@ struct ModelsSettingsView: View {
                     VStack(alignment: .leading, spacing: 16) {
                         RoleHeader(
                             title: "Relecture et mise en forme",
-                            caption: "Corrige les mots mal entendus, puis ponctue le texte. Un seul modèle pour les deux."
+                            caption: "Corrige les mots mal entendus, puis ponctue le texte."
                         )
                         LanguageModelsList(openPane: openPane)
                     }
@@ -127,13 +127,15 @@ private struct OnlineEnginesList: View {
 // MARK: - Relecture et mise en forme
 
 /// Les LLM du catalogue, par fournisseur : en ligne (avec clé) puis sur le Mac (Apple Intelligence,
-/// serveur local). Un clic sur un modèle le choisit pour la relecture et la mise en forme.
+/// serveur local). Un clic sur un modèle le choisit pour la relecture, et pour la mise en forme si elle n'a pas le sien.
 private struct LanguageModelsList: View {
     var openPane: (SettingsView.Pane) -> Void
 
     @Environment(ReviewCoordinator.self) private var reviewer
     @Environment(FormattingCoordinator.self) private var formatter
     @AppStorage(ReviewSettings.modelKey) private var modelID = LLMCatalog.defaultModelID
+    /// Vide : la mise en forme prend le modèle de la relecture.
+    @AppStorage(FormattingSettings.modelKey) private var formattingModelID = ""
 
     private static var providers: [APIProvider] {
         var list: [APIProvider] = []
@@ -149,7 +151,9 @@ private struct LanguageModelsList: View {
             if selected.isRetired {
                 // Modèle choisi autrefois, retiré du catalogue : rien n'est envoyé tant qu'un autre n'est pas choisi.
                 Label {
-                    Text("« \(selected.displayName) » n'est plus proposé : la relecture et la mise en forme sont en pause. Choisis un autre modèle ci-dessous.")
+                    Text(formattingModelID.isEmpty
+                        ? "« \(selected.displayName) » n'est plus proposé : la relecture et la mise en forme sont en pause. Choisis un autre modèle ci-dessous."
+                        : "« \(selected.displayName) » n'est plus proposé : la relecture est en pause. Choisis un autre modèle ci-dessous.")
                         .fixedSize(horizontal: false, vertical: true)
                 } icon: {
                     Image(systemName: "exclamationmark.circle.fill")
@@ -174,10 +178,15 @@ private struct LanguageModelsList: View {
             .font(.callout)
         }
         .onChange(of: modelID) {
-            // La relecture et la mise en forme (même modèle) réévaluent le modèle choisi et sa clé.
+            // La relecture et la mise en forme réévaluent leur modèle et sa clé.
             reviewer.keysRevision += 1
             formatter.keysRevision += 1
         }
+    }
+
+    /// Ce modèle fait-il la mise en forme : le sien s'il est choisi, sinon celui de la relecture.
+    private func formatsText(_ model: LLMModel) -> Bool {
+        model.id == (formattingModelID.isEmpty ? modelID : formattingModelID)
     }
 
     private func providerCard(_ provider: APIProvider) -> some View {
@@ -193,7 +202,7 @@ private struct LanguageModelsList: View {
                 .font(.body.weight(.semibold))
             FlowLayout(spacing: 6, lineSpacing: 6) {
                 ForEach(models) { model in
-                    ModelChip(model: model, isSelected: model.id == modelID) {
+                    ModelChip(model: model, isSelected: model.id == modelID, formats: formatsText(model)) {
                         withAnimation(Theme.spring) { modelID = model.id }
                     }
                 }
@@ -210,7 +219,8 @@ private struct LanguageModelsList: View {
             } else if provider == .localServer {
                 // Son adresse se règle dans Relecture, une fois le modèle choisi.
                 Button("Choisir et régler…") {
-                    modelID = LLMCatalog.localServerModelID
+                    // Déjà choisi pour la mise en forme : on vient le régler, la relecture garde son modèle.
+                    if !models.contains(where: formatsText) { modelID = LLMCatalog.localServerModelID }
                     // Cette vue disparaît aussitôt : son `onChange` ne suffirait pas.
                     reviewer.keysRevision += 1
                     formatter.keysRevision += 1
@@ -224,13 +234,23 @@ private struct LanguageModelsList: View {
     }
 }
 
-/// Un modèle du catalogue, choisi ou non pour la relecture.
+/// Un modèle du catalogue, choisi ou non pour la relecture (coche) ou seulement pour la mise en forme (¶).
 private struct ModelChip: View {
     let model: LLMModel
     let isSelected: Bool
+    let formats: Bool
     var onSelect: () -> Void
 
     @State private var isHovered = false
+
+    private var help: String {
+        switch (isSelected, formats) {
+        case (true, true): String(localized: "Utilisé pour la relecture et la mise en forme")
+        case (true, false): String(localized: "Utilisé pour la relecture")
+        case (false, true): String(localized: "Utilisé pour la mise en forme. Clique pour l'utiliser aussi pour la relecture.")
+        case (false, false): String(localized: "\(model.detail). Clique pour l'utiliser.")
+        }
+    }
 
     private var label: String {
         switch model.provider {
@@ -245,6 +265,9 @@ private struct ModelChip: View {
             HStack(spacing: 4) {
                 if isSelected {
                     Image(systemName: "checkmark")
+                        .font(.caption2.weight(.bold))
+                } else if formats {
+                    Image(systemName: "paragraphsign")
                         .font(.caption2.weight(.bold))
                 }
                 Text(verbatim: label)
@@ -262,9 +285,7 @@ private struct ModelChip: View {
         }
         .buttonStyle(.plain)
         .onHover { isHovered = $0 }
-        .help(isSelected
-            ? String(localized: "Utilisé pour la relecture et la mise en forme")
-            : String(localized: "\(model.detail). Clique pour l'utiliser."))
+        .help(help)
         .accessibilityAddTraits(isSelected ? .isSelected : [])
     }
 }
