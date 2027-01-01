@@ -51,9 +51,11 @@ There is no Earfox subscription. Run it locally for free, or plug in the provide
 | | On your Mac, free | Online, with your key |
 |---|---|---|
 | **Transcription** | Whisper | ElevenLabs Scribe, OpenAI |
-| **Review and clean-up** | Apple Intelligence, on compatible Macs | Claude, GPT, DeepSeek |
+| **Review and clean-up** | Apple Intelligence on compatible Macs, or your own local server | Claude, GPT, DeepSeek |
 
 To transcribe locally, download a Whisper model **and** "Voice separation" in Settings › Models.
+
+To review with a local server, start any OpenAI-compatible one (llama-server, LM Studio, MLX…), then choose "Local server" in Settings › Review and press "Test".
 
 ## Your conversations are yours
 
@@ -64,7 +66,8 @@ Earfox has **no server, no account and no analytics**. Recordings and transcript
 
 - **Online transcription:** the audio and your glossary terms go to that provider.
 - **Online review:** the transcript, your context notes and your glossary go to that provider. Once its key is added, the review starts automatically after each transcription. You can turn that off in Settings › Review.
-- **Local models** are downloaded from Hugging Face.
+- **Whisper and voice separation models** are downloaded from Hugging Face.
+- **Local server:** the transcript, your context notes and your glossary go to the server you started on your Mac. They stay there as long as that server runs the model itself.
 
 </details>
 

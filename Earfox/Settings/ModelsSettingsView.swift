@@ -126,8 +126,8 @@ private struct OnlineEnginesList: View {
 
 // MARK: - Relecture et mise en forme
 
-/// Les LLM du catalogue, par fournisseur : en ligne (avec clé) puis sur le Mac (Apple Intelligence).
-/// Un clic sur un modèle le choisit pour la relecture et la mise en forme.
+/// Les LLM du catalogue, par fournisseur : en ligne (avec clé) puis sur le Mac (Apple Intelligence,
+/// serveur local). Un clic sur un modèle le choisit pour la relecture et la mise en forme.
 private struct LanguageModelsList: View {
     var openPane: (SettingsView.Pane) -> Void
 
@@ -162,7 +162,7 @@ private struct LanguageModelsList: View {
             VStack(spacing: 10) {
                 ForEach(online) { provider in providerCard(provider) }
             }
-            SubgroupHeader(title: "Sur ton Mac", systemImage: "laptopcomputer", note: "Gratuit et privé.")
+            SubgroupHeader(title: "Sur ton Mac", systemImage: "laptopcomputer", note: "Gratuit, sans clé API.")
             VStack(spacing: 10) {
                 ForEach(local) { provider in providerCard(provider) }
             }
@@ -183,8 +183,13 @@ private struct LanguageModelsList: View {
     private func providerCard(_ provider: APIProvider) -> some View {
         let models = LLMCatalog.models.filter { $0.provider == provider }
         let readiness = models.first.map { reviewer.readiness(of: $0) } ?? .unavailable
-        return RoleCard(systemImage: provider.requiresKey ? "sparkles" : "apple.intelligence") {
-            Text(verbatim: provider.requiresKey ? provider.displayName : String(localized: "Apple Intelligence"))
+        let icon = switch provider {
+        case .appleIntelligence: "apple.intelligence"
+        case .localServer: "server.rack"
+        default: "sparkles"
+        }
+        return RoleCard(systemImage: icon) {
+            Text(verbatim: provider.displayName)
                 .font(.body.weight(.semibold))
             FlowLayout(spacing: 6, lineSpacing: 6) {
                 ForEach(models) { model in
@@ -202,6 +207,16 @@ private struct LanguageModelsList: View {
         } trailing: {
             if provider.requiresKey {
                 KeyStatus(isReady: readiness.isReady) { openPane(.apiKeys) }
+            } else if provider == .localServer {
+                // Son adresse se règle dans Relecture, une fois le modèle choisi.
+                Button("Choisir et régler…") {
+                    modelID = LLMCatalog.localServerModelID
+                    // Cette vue disparaît aussitôt : son `onChange` ne suffirait pas.
+                    reviewer.keysRevision += 1
+                    formatter.keysRevision += 1
+                    openPane(.review)
+                }
+                .buttonStyle(.bordered)
             } else {
                 LocalStatus(readiness: readiness)
             }
@@ -217,6 +232,14 @@ private struct ModelChip: View {
 
     @State private var isHovered = false
 
+    private var label: String {
+        switch model.provider {
+        case .appleIntelligence: String(localized: "Modèle d'Apple")
+        case .localServer: String(localized: "Ton modèle")
+        default: model.displayName
+        }
+    }
+
     var body: some View {
         Button(action: onSelect) {
             HStack(spacing: 4) {
@@ -224,7 +247,7 @@ private struct ModelChip: View {
                     Image(systemName: "checkmark")
                         .font(.caption2.weight(.bold))
                 }
-                Text(verbatim: model.provider.requiresKey ? model.displayName : String(localized: "Modèle d'Apple"))
+                Text(verbatim: label)
             }
             .font(.caption.weight(isSelected ? .semibold : .regular))
             .padding(.horizontal, 8)

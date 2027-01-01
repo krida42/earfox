@@ -5,6 +5,8 @@ import Foundation
 nonisolated enum LLMCatalog {
     static let defaultModelID = "anthropic/claude-opus-5-5"
     static let appleModelID = "appleIntelligence/on-device"
+    /// Le modèle du serveur local, quel qu'il soit (voir `LocalServer` pour son adresse et son nom).
+    static let localServerModelID = "localServer/default"
 
     /// Mots de transcription par demande pour Apple Intelligence, calculés pour sa fenêtre de 4 096 jetons
     /// (consigne, demande et réponse ensemble). Mesuré avec le compteur du modèle (`tokenCount`, AFM 3 Core,
@@ -43,14 +45,21 @@ nonisolated enum LLMCatalog {
                  displayName: String(localized: "Apple Intelligence (sur ton Mac)"),
                  detail: String(localized: "Gratuit et privé, moins précis"),
                  maxWordsPerRequest: appleWordsPerRequest),
+        // Sur le Mac aussi : le modèle que l'utilisateur fait tourner lui-même.
+        LLMModel(provider: .localServer, modelID: "default",
+                 displayName: String(localized: "Serveur local (sur ton Mac)"),
+                 detail: String(localized: "Le modèle de ton choix, sur un serveur que tu lances"),
+                 maxWordsPerRequest: LocalServer.wordsPerRequest,
+                 maxOutputTokens: LocalServer.maxOutputTokens),
     ]
 
     static func model(id: String) -> LLMModel? { models.first { $0.id == id } }
 
     /// Le client qui parle au fournisseur du modèle. La session par défaut limite chaque essai à 15 min.
     /// `apiKey` est ignorée pour un modèle sans clé (`APIProvider.requiresKey`).
-    static func makeClient(for model: LLMModel, apiKey: String, session: URLSession = LLMHTTP.session) -> any LLMClient {
-        switch model.provider {
+    static func makeClient(for model: LLMModel, apiKey: String, session customSession: URLSession? = nil) -> any LLMClient {
+        let session = customSession ?? LLMHTTP.session
+        return switch model.provider {
         case .anthropic:
             AnthropicClient(model: model, apiKey: apiKey, session: session)
         case .openAI:
@@ -59,6 +68,12 @@ nonisolated enum LLMCatalog {
             OpenAICompatibleClient(model: model, flavor: .deepSeek, apiKey: apiKey, session: session)
         case .appleIntelligence:
             AppleFoundationClient(model: model)
+        case .localServer:
+            if let server = LocalServer.current() {
+                OpenAICompatibleClient(model: model, server: server, session: customSession ?? LocalServer.session)
+            } else {
+                UnsupportedLLMClient(model: model, error: LLMReadiness.invalidLocalServerAddress.error)
+            }
         case .elevenLabs:
             // Aucun modèle du catalogue : ElevenLabs ne sert qu'à la transcription.
             UnsupportedLLMClient(model: model)
@@ -81,16 +96,22 @@ nonisolated enum LLMCatalog {
         return localReadiness(model.provider)
     }
 
-    /// État d'un fournisseur sans clé : Apple Intelligence prête ou non sur ce Mac.
+    /// État d'un fournisseur sans clé : Apple Intelligence prête ou non sur ce Mac, adresse du serveur local valable
+    /// ou non. Un serveur éteint n'est découvert qu'à la demande, qui le dit.
     static func localReadiness(for provider: APIProvider) -> LLMReadiness {
-        provider == .appleIntelligence ? AppleFoundationClient.readiness() : .unavailable
+        switch provider {
+        case .appleIntelligence: AppleFoundationClient.readiness()
+        case .localServer: LocalServer.current() == nil ? .invalidLocalServerAddress : .ready
+        default: .unavailable
+        }
     }
 }
 
-/// Fournisseur sans modèle de langage : chaque demande échoue avec un message clair.
+/// Fournisseur sans modèle de langage, ou mal réglé : chaque demande échoue avec un message clair.
 nonisolated private struct UnsupportedLLMClient: LLMClient {
     let model: LLMModel
+    var error: LLMError?
     func complete(_ request: LLMRequest) async throws -> LLMResponse {
-        throw LLMError.http(status: 0, message: String(localized: "\(model.provider.displayName) ne propose pas de modèle de langage."))
+        throw error ?? LLMError.http(status: 0, message: String(localized: "\(model.provider.displayName) ne propose pas de modèle de langage."))
     }
 }

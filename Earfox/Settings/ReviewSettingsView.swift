@@ -25,10 +25,10 @@ struct ReviewSettingsView: View {
                         Text(Self.pickerLabel(model, readiness: .retired))
                             .tag(model.id)
                     }
-                    ForEach(Self.providers) { provider in
-                        Section(Self.groupTitle(provider)) {
-                            ForEach(LLMCatalog.models.filter { $0.provider == provider }) { option in
-                                Text(Self.pickerLabel(option, readiness: readiness[provider] ?? .ready))
+                    ForEach(Self.modelGroups, id: \.title) { group in
+                        Section(group.title) {
+                            ForEach(group.models) { option in
+                                Text(Self.pickerLabel(option, readiness: readiness[option.provider] ?? .ready))
                                     .tag(option.id)
                             }
                         }
@@ -37,6 +37,10 @@ struct ReviewSettingsView: View {
 
                 ModelStatusRow(model: model, readiness: model.isRetired ? .retired : readiness[model.provider] ?? .ready) {
                     openPane(.apiKeys)
+                }
+
+                if model.provider == .localServer {
+                    LocalServerFields(onChange: refreshModels)
                 }
 
                 Toggle("Relire automatiquement après la transcription", isOn: $autoRun)
@@ -87,11 +91,7 @@ struct ReviewSettingsView: View {
         }
         .formStyle(.grouped)
         .animation(Theme.spring, value: glossary.entries)
-        .onChange(of: modelID) {
-            // La relecture et la mise en forme (même modèle) réévaluent le modèle choisi et sa clé.
-            reviewer.keysRevision += 1
-            formatter.keysRevision += 1
-        }
+        .onChange(of: modelID, refreshModels)
         .sheet(item: $editor) { request in
             GlossaryEntryEditor(entry: request.entry) { term, misheard, note in
                 withAnimation(Theme.spring) {
@@ -108,16 +108,24 @@ struct ReviewSettingsView: View {
         }
     }
 
-    /// Fournisseurs dans l'ordre du catalogue.
-    private static var providers: [APIProvider] {
-        var list: [APIProvider] = []
-        for model in LLMCatalog.models where !list.contains(model.provider) { list.append(model.provider) }
-        return list
+    /// La relecture et la mise en forme (même modèle) réévaluent le modèle choisi et ce qui lui manque.
+    private func refreshModels() {
+        reviewer.keysRevision += 1
+        formatter.keysRevision += 1
     }
 
-    /// Titre du groupe de modèles : le fournisseur, ou « Sur ton Mac » pour un modèle sans clé.
-    private static func groupTitle(_ provider: APIProvider) -> String {
-        provider.requiresKey ? provider.displayName : String(localized: "Sur ton Mac")
+    /// Modèles du menu, dans l'ordre du catalogue : un groupe par fournisseur en ligne, puis « Sur ton Mac ».
+    static var modelGroups: [(title: String, models: [LLMModel])] {
+        var groups: [(title: String, models: [LLMModel])] = []
+        for model in LLMCatalog.models {
+            let title = model.provider.requiresKey ? model.provider.displayName : String(localized: "Sur ton Mac")
+            if let index = groups.firstIndex(where: { $0.title == title }) {
+                groups[index].models.append(model)
+            } else {
+                groups.append((title, [model]))
+            }
+        }
+        return groups
     }
 
     /// Nom du modèle dans le menu, avec ce qui lui manque.

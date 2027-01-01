@@ -73,7 +73,7 @@ struct PendingWork: Equatable {
     var isPaid: Bool { onlineTranscriptions + onlineReviews + onlineFormattings > 0 }
 
     /// État des trois coordinateurs. Une relecture ou une mise en forme passe par un service en ligne si le modèle
-    /// choisi demande une clé (tout sauf Apple Intelligence).
+    /// choisi demande une clé (tout sauf Apple Intelligence et le serveur local).
     static func current(
         transcriber: TranscriptionCoordinator?, reviewer: ReviewCoordinator?, formatter: FormattingCoordinator?
     ) -> PendingWork {

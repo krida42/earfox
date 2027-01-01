@@ -640,6 +640,8 @@ nonisolated struct LLMClientTests {
                 #expect((client as? OpenAICompatibleClient)?.flavor == .deepSeek)
             case .appleIntelligence:
                 #expect(client is AppleFoundationClient)
+            case .localServer:
+                #expect((client as? OpenAICompatibleClient)?.flavor == .localServer)
             case .elevenLabs:
                 Issue.record("ElevenLabs n'a pas de LLM")
             }

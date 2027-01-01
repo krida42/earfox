@@ -3,9 +3,9 @@ import Foundation
 /// Relit une transcription avec un LLM et renvoie les propositions retrouvées dans les mots.
 ///
 /// Les longs enregistrements sont découpés en blocs d'environ `targetWordsPerChunk` mots sans couper un tour,
-/// chacun accompagné de quelques tours voisins pour le sens (« context only » : rien n'y est accepté). Un modèle à
-/// petite fenêtre de contexte (`LLMModel.maxWordsPerRequest`, Apple Intelligence) reçoit des blocs plus petits et
-/// la consigne courte (`ReviewPrompt.Style.compact`).
+/// chacun accompagné de quelques tours voisins pour le sens (« context only » : rien n'y est accepté). Un modèle
+/// sur le Mac (`LLMModel.maxWordsPerRequest`) reçoit des blocs plus petits, et sa propre consigne
+/// (`ReviewPrompt.Style`).
 /// Les blocs sont relus l'un après l'autre. Un bloc en échec passagère est réessayé une fois ; une réponse
 /// coupée fait redécouper le bloc en deux. Un bloc qui échoue malgré tout est noté « non relu », les autres
 /// sont gardés.
@@ -40,8 +40,13 @@ nonisolated struct ReviewEngine: Sendable {
     /// Attente avant de réessayer un bloc (zéro dans les tests).
     var retryDelay: Duration = .seconds(2)
     /// Plafond de la réponse par bloc, réflexion comprise. Celui du contrat : accepté par tous les fournisseurs
-    /// du catalogue (les clients ne l'ajustent pas au modèle).
+    /// du catalogue ; un modèle peut en avoir un plus bas (`LLMModel.maxOutputTokens`).
     var maxOutputTokens = 16_000
+    /// Avec un modèle à réponse plafonnée, chaque réponse coupée coûte une longue attente. Après 3 de suite, le
+    /// morceau est laissé non relu et on passe à la suite ; après 2 morceaux laissés de suite, la relecture s'arrête :
+    /// le modèle réfléchit sans fin, ou sa fenêtre est trop petite.
+    static let maxTruncationsPerPiece = 3
+    static let maxAbandonedPieces = 2
 
     init(client: any LLMClient, interfaceLanguage: String = "French") {
         self.client = client
@@ -79,6 +84,10 @@ nonisolated struct ReviewEngine: Sendable {
         await progress(0)
 
         var index = 0
+        // Comptés de suite : un bloc relu remet tout à zéro.
+        let hasCappedAnswers = client.model.maxOutputTokens != nil
+        var truncations = 0
+        var abandonedPieces = 0
         while index < queue.count {
             try Task.checkCancellation()
             guard await shouldContinue() else { throw CancellationError() }
@@ -86,15 +95,18 @@ nonisolated struct ReviewEngine: Sendable {
             let request = LLMRequest(
                 system: system,
                 prompt: ReviewPrompt.userMessage(turns: Self.turns(for: chunk, transcript: transcript, speakers: speakers), style: style),
-                maxOutputTokens: maxOutputTokens,
-                jsonSchema: ReviewPrompt.jsonSchema,
+                maxOutputTokens: min(maxOutputTokens, client.model.maxOutputTokens ?? maxOutputTokens),
+                jsonSchema: ReviewPrompt.jsonSchema(for: style),
                 schemaName: ReviewPrompt.schemaName
             )
             do {
                 let proposals = try await proposals(for: request)
                 outcome.items += Self.items(from: proposals, in: transcript, reviewable: chunk.reviewRange, taken: &taken)
                 outcome.reviewedChunks += 1
-            } catch LLMError.truncated where chunk.reviewRange.count > 1 {
+                (truncations, abandonedPieces) = (0, 0)
+            } catch LLMError.truncated where chunk.reviewRange.count > 1
+                && !(hasCappedAnswers && truncations + 1 >= Self.maxTruncationsPerPiece) {
+                truncations += 1
                 // Réponse coupée : deux blocs plus petits plutôt que la même demande.
                 queue.replaceSubrange(index...index, with: Self.split(
                     chunk, counts: counts, contextBefore: contextTurnsBefore, contextAfter: contextTurnsAfter
@@ -104,8 +116,13 @@ nonisolated struct ReviewEngine: Sendable {
                 if TranscriptionCoordinator.isCancellation(error) { throw CancellationError() }
                 if outcome.failure == nil { outcome.failure = error }
                 outcome.unreviewed += Array(chunk.reviewRange)
-                if Self.stopsReview(error) {
-                    // Clé, crédit, service ou réseau : les blocs suivants échoueraient de la même façon.
+                if error as? LLMError == .truncated { (truncations, abandonedPieces) = (0, abandonedPieces + 1) }
+                let givesUp = hasCappedAnswers && abandonedPieces >= Self.maxAbandonedPieces
+                if givesUp {
+                    outcome.failure = LLMError.modelUnavailable(String(localized: "Le modèle local n'arrive pas au bout de ses réponses. Essaie un autre modèle, ou agrandis sa fenêtre de contexte."))
+                }
+                if givesUp || Self.stopsReview(error) {
+                    // Clé, crédit, service, réseau ou réponses toujours coupées : la suite échouerait de la même façon.
                     for rest in queue[(index + 1)...] { outcome.unreviewed += Array(rest.reviewRange) }
                     await progress(1)
                     return outcome
