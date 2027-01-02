@@ -55,15 +55,46 @@ There is no Earfox subscription. Run it locally for free, or plug in the provide
 
 To transcribe locally, download a Whisper model **and** "Voice separation" in Settings › Models.
 
+## Ask your AI assistant about your calls
+
+Earfox comes with an [MCP](https://modelcontextprotocol.io) server, `earfox-mcp`, so that an AI app of your choice can list your recordings, search what was said and read the transcripts. It can only read, and nothing uses it until you add it to that app.
+
+**Claude Code:**
+
+```bash
+claude mcp add --transport stdio earfox -- /Applications/Earfox.app/Contents/Helpers/earfox-mcp
+```
+
+**OpenCode**, in `opencode.json`:
+
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "earfox": {
+      "type": "local",
+      "command": ["/Applications/Earfox.app/Contents/Helpers/earfox-mcp"]
+    }
+  }
+}
+```
+
+**Any other MCP client** that runs local (stdio) servers: give it the path `/Applications/Earfox.app/Contents/Helpers/earfox-mcp`.
+
+If Earfox is in `~/Applications`, use the full path of that folder instead.
+
+What the assistant reads is sent to the provider of the model it uses, even if the recording was transcribed on your Mac.
+
 ## Your conversations are yours
 
-Earfox has **no server, no account and no analytics**. Recordings and transcripts live on your Mac, and API keys in the macOS Keychain. With local models, your audio and text never leave it.
+Earfox has **no server, no account and no analytics**. Recordings and transcripts live on your Mac, and API keys in the macOS Keychain. With local models, your audio and text never leave it, unless you connect an AI app to the MCP server.
 
 <details>
 <summary><b>What is sent when you choose an online model</b></summary>
 
 - **Online transcription:** the audio and your glossary terms go to that provider.
 - **Online review:** the transcript, your context notes and your glossary go to that provider. Once its key is added, the review starts automatically after each transcription. You can turn that off in Settings › Review.
+- **MCP server:** nothing, unless you add it to an AI app. That app's model provider then receives the titles, names and passages it reads.
 - **Local models** are downloaded from Hugging Face.
 
 </details>
@@ -129,4 +160,4 @@ Delete API keys in Settings › API Keys, then delete Earfox from your Applicati
 
 ## License
 
-[MIT](LICENSE). Earfox relies on [WhisperKit](https://github.com/argmaxinc/argmax-oss-swift) (MIT) and [FluidAudio](https://github.com/FluidInference/FluidAudio) (Apache 2.0). Their licenses are in [ThirdPartyLicenses.txt](Earfox/Resources/ThirdPartyLicenses.txt).
+[MIT](LICENSE). Earfox relies on [WhisperKit](https://github.com/argmaxinc/argmax-oss-swift) (MIT), [FluidAudio](https://github.com/FluidInference/FluidAudio) (Apache 2.0) and, for its MCP server, the [MCP Swift SDK](https://github.com/modelcontextprotocol/swift-sdk) (Apache 2.0 and MIT). Their licenses are in [ThirdPartyLicenses.txt](Earfox/Resources/ThirdPartyLicenses.txt).
