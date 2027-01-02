@@ -1,7 +1,7 @@
 import Foundation
 import Security
 
-/// Fournisseurs de modèles : en ligne avec une clé API, ou sur le Mac sans clé (Apple Intelligence).
+/// Fournisseurs de modèles : en ligne avec une clé API, ou sur le Mac sans clé (Apple Intelligence, serveur local).
 nonisolated enum APIProvider: String, CaseIterable, Identifiable, Sendable {
     case elevenLabs
     case openAI
@@ -10,6 +10,8 @@ nonisolated enum APIProvider: String, CaseIterable, Identifiable, Sendable {
     /// Le modèle d'Apple Intelligence, sur le Mac (framework FoundationModels) : ni clé, ni téléchargement.
     /// Absent de `supported` : il n'a rien à faire dans Réglages › Clés API.
     case appleIntelligence
+    /// Un serveur au format OpenAI lancé par l'utilisateur sur son Mac (`LocalServer`), sans clé. Absent de `supported`.
+    case localServer
 
     var id: String { rawValue }
 
@@ -20,12 +22,13 @@ nonisolated enum APIProvider: String, CaseIterable, Identifiable, Sendable {
         case .anthropic: "Anthropic"
         case .deepSeek: "DeepSeek"
         case .appleIntelligence: "Apple Intelligence"
+        case .localServer: String(localized: "Serveur local")
         }
     }
 
     /// Faux pour un modèle qui tourne sur le Mac : il est prêt quand le système l'est, sans clé
     /// (voir `LLMCatalog.readiness`).
-    var requiresKey: Bool { self != .appleIntelligence }
+    var requiresKey: Bool { self != .appleIntelligence && self != .localServer }
 
     /// À quoi sert la clé, en une ligne.
     var usage: String {
@@ -35,10 +38,12 @@ nonisolated enum APIProvider: String, CaseIterable, Identifiable, Sendable {
         case .anthropic: String(localized: "Relecture avec Claude")
         case .deepSeek: String(localized: "Relecture avec DeepSeek")
         case .appleIntelligence: String(localized: "Relecture et mise en forme sur ton Mac, sans clé")
+        case .localServer: String(localized: "Relecture et mise en forme sur ton Mac, sans clé")
         }
     }
 
-    /// Page où créer une clé ; pour Apple Intelligence, ses réglages dans Réglages Système.
+    /// Page où créer une clé ; pour Apple Intelligence, ses réglages dans Réglages Système ;
+    /// pour un serveur local, la page de llama.cpp.
     var keyPageURL: URL {
         switch self {
         case .elevenLabs: URL(string: "https://elevenlabs.io/app/settings/api-keys")!
@@ -46,6 +51,7 @@ nonisolated enum APIProvider: String, CaseIterable, Identifiable, Sendable {
         case .anthropic: URL(string: "https://platform.claude.com/settings/keys")!
         case .deepSeek: URL(string: "https://platform.deepseek.com/api_keys")!
         case .appleIntelligence: URL(string: "x-apple.systempreferences:com.apple.Siri-Settings.extension")!
+        case .localServer: URL(string: "https://github.com/ggml-org/llama.cpp")!
         }
     }
 

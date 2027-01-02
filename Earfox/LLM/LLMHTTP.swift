@@ -144,6 +144,14 @@ nonisolated enum LLMHTTP {
         apiKey: String
     ) -> LLMAttemptFailure {
         let service = serviceError(from: body)
+        if provider == .localServer, service?.type == "exceed_context_size_error" {
+            // Bloc trop long pour la fenêtre du modèle (llama-server) : à redécouper, comme une réponse coupée.
+            return LLMAttemptFailure(error: .truncated, isRetryable: false)
+        }
+        if status == 401, provider == .localServer {
+            let message = String(localized: "Le serveur local demande une clé. Relance-le sans clé, puis réessaie.")
+            return LLMAttemptFailure(error: .modelUnavailable(message), isRetryable: false)
+        }
         if status == 401 {
             return LLMAttemptFailure(error: .invalidAPIKey(provider), isRetryable: false)
         }

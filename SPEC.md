@@ -56,15 +56,17 @@ Whisper can stop before the end, return nothing at all, switch language from one
 
 ## LLM review
 
-- **Trigger**: automatic after each transcription if the chosen model has its key ("Review automatically after transcription" setting, on by default). Otherwise, a "Review" button in the header.
-- **Models**: Claude Opus 5.5 by default; Claude Fable 5.2, Claude Sonnet 5.5, Claude Haiku 5.5, GPT-6.2 Astra, GPT-6.2 Sol, GPT-5 mini, DeepSeek V4 Pro, and Apple Intelligence (on the Mac, no key, small context window) are also available. MLX (downloaded local LLMs): later, as it needs the Metal toolchain to build.
+- **Trigger**: automatic after each transcription if the chosen model is ready: key added, Apple Intelligence available, or valid local server address ("Review automatically after transcription" setting, on by default). Otherwise, a "Review" button in the header.
+- **Models**: Claude Opus 5.5 by default; Claude Fable 5.2, Claude Sonnet 5.5, Claude Haiku 5.5, GPT-6.2 Astra, GPT-6.2 Sol, GPT-5 mini, DeepSeek V4 Pro, Apple Intelligence (on the Mac, no key, small context window) and a local server are also available. MLX (downloaded local LLMs): later, as it needs the Metal toolchain to build.
+- **Local server**: any server on this Mac that speaks the OpenAI Chat Completions format (llama-server, LM Studio, MLX…), started by the user with the model of their choice. Settings › Review holds its address (`http://127.0.0.1:8080/v1` by default) and a model name, needed only if the server lists several, with a button to test it. Only loopback addresses are accepted, redirects and proxies are ignored, and no key is sent; what the server does with the text depends on the server. A stopped server is only noticed when a review starts, which then says so. Blocks of 500 words, which fit a small context window; answers without reasons, alternatives or glossary terms and capped at 3,000 tokens, as writing is what takes time on a Mac. Thinking is turned off. A passage whose answers keep being cut off is left unreviewed; after two in a row, the review stops.
+- **Models on the Mac are less accurate**: their corrections are applied automatically only when they restore a glossary term; the others become suggestions.
 - **Retired model**: a previously chosen model that is no longer offered is never silently replaced by the default (which may cost more): it stays selected but "not ready", with a message asking to choose another one. Nothing is sent until another model is chosen.
 - **What the LLM fixes**: misheard words (proper nouns, jargon, homophones, cut-off words), obvious inconsistencies. **Never**: rewording, fixing the grammar of spoken language, removing verbal tics (that is formatting), translating, changing speakers, touching untranscribed passages.
 - **A separate layer**: `review.json`, next to `transcript.raw.json`. Each proposal keeps the original text. Transcribing again archives the review (`review-<date>.json`); the confirmation sheet says so beforehand. Decisions whose text comes back identical, at the same moment (within 1 s) and in a single place, are carried over to the new version; all its turns are then "not reviewed", and the next review (automatic or manual) keeps those decisions.
 - **Display in the text**: safe correction = applied, light blue background; suggestion = original text with a dotted underline; needs you = amber background. A click opens a small card under the paragraph: before / after, the reason, and the actions (revert to the original, accept, ignore, choose another option, type your own, ▶︎ replay the passage).
 - **Navigation**: "N to check" counter in the header; ⌘↩ goes to the next one.
 - **Inspector** (right side, can be hidden): To Check · Context · Glossary.
-- **Global glossary**: an accepted term is added automatically with its misheard form; the list can be edited in Settings › Review. Sent to the engine (Scribe keyterms) and to the LLM.
+- **Global glossary**: an accepted term is added automatically with its misheard form (not with a local server, whose short answers do not name the term); the list can be edited in Settings › Review. Sent to the engine (Scribe keyterms) and to the LLM.
 - **Context**: an optional field in the "Transcribe" card and in the inspector; sent to the LLM (no transcription engine has a field for it; the glossary terms are what goes to the engine). Changing it afterwards offers to run the review again.
 - **Long recordings**: split into blocks of a few thousand words, with some surrounding text for meaning.
 
@@ -93,7 +95,7 @@ Whisper can stop before the end, return nothing at all, switch language from one
 - **Kept by default**: verbal tics ("du coup", "en fait", "like", "you know") and interjections. A setting removes the tics.
 - **Non-verbal sounds**: [laughter], [sigh]… when the engine detects them (Scribe does).
 - **Guard**: word-by-word comparison with the reviewed version; only allowed removals get through.
-- **Model**: the same as for the review (same key). Without it, formatting uses the fixed rules alone, and says so.
+- **Model**: the same as for the review by default; Settings › Review can set another one (for example an online or local model for the review and Apple Intelligence for the punctuation). Without a model that is ready, formatting uses the fixed rules alone, and says so.
 - **Three views: Raw / Reviewed / Clean**; in Clean, holding ⌥ shows the removed words in gray where they were.
 
 ## Stack
@@ -108,7 +110,7 @@ Whisper can stop before the end, return nothing at all, switch language from one
 |---|---|---|
 | Transcription | WhisperKit (Whisper large-v3-turbo and smaller); Parakeet v3 through FluidAudio (later); Apple SpeechAnalyzer (later) | ElevenLabs Scribe v3; OpenAI gpt-4o-transcribe-diarize (retired by OpenAI on February 26, 2027; as of December 2026 its replacement, `gpt-transcribe`, does not separate voices) |
 | Diarization | FluidAudio | Included in Scribe and OpenAI |
-| LLM | Apple Intelligence (Foundation Models); MLX Swift later (needs the Metal toolchain) | Anthropic (Claude Opus 5.5 by default, Fable 5.2, Sonnet 5.5, Haiku 5.5), OpenAI (GPT-6.2 Astra and Sol, GPT-5 mini), DeepSeek (V4 Pro) |
+| LLM | Apple Intelligence (Foundation Models); any OpenAI-compatible server on this Mac; MLX Swift later (needs the Metal toolchain) | Anthropic (Claude Opus 5.5 by default, Fable 5.2, Sonnet 5.5, Haiku 5.5), OpenAI (GPT-6.2 Astra and Sol, GPT-5 mini), DeepSeek (V4 Pro) |
 
 Recommended chain: **Scribe → Claude**.
 

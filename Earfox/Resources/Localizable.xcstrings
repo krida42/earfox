@@ -61,6 +61,16 @@
         }
       }
     },
+    "%@ ajoute la ponctuation et les paragraphes, sans changer un mot." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ adds punctuation and paragraphs without changing a word."
+          }
+        }
+      }
+    },
     "%@ l'avait terminée le %@, mais elle n'avait pas pu être enregistrée. La reprendre ne coûte rien." : {
       "localizations" : {
         "en" : {
@@ -633,6 +643,16 @@
         }
       }
     },
+    "Adresse du serveur" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server address"
+          }
+        }
+      }
+    },
     "Afficher dans le Finder" : {
       "localizations" : {
         "en" : {
@@ -909,16 +929,6 @@
         }
       }
     },
-    "Apple Intelligence" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Apple Intelligence"
-          }
-        }
-      }
-    },
     "Apple Intelligence (sur ton Mac)" : {
       "localizations" : {
         "en" : {
@@ -1075,6 +1085,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "No microphone is available. Connect one or choose an input in System Settings › Sound."
+          }
+        }
+      }
+    },
+    "Aucun serveur local ne répond sur %@. Lance-le, puis réessaie." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No local server is responding at %@. Start it, then try again."
           }
         }
       }
@@ -1385,6 +1405,16 @@
         }
       }
     },
+    "Choisir et régler…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose and Set Up…"
+          }
+        }
+      }
+    },
     "Choisis un enregistrement" : {
       "localizations" : {
         "en" : {
@@ -1475,6 +1505,16 @@
         }
       }
     },
+    "Comme la relecture" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Same as review"
+          }
+        }
+      }
+    },
     "Connexion perdue avec %@. Vérifie ta connexion Internet et réessaie." : {
       "localizations" : {
         "en" : {
@@ -1545,12 +1585,12 @@
         }
       }
     },
-    "Corrige les mots mal entendus, puis ponctue le texte. Un seul modèle pour les deux." : {
+    "Corrige les mots mal entendus, puis ponctue le texte." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fixes misheard words, then punctuates the text. One model does both."
+            "value" : "Fixes misheard words, then punctuates the text."
           }
         }
       }
@@ -2171,12 +2211,12 @@
         }
       }
     },
-    "Gratuit et privé." : {
+    "Gratuit, sans clé API." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Free and private."
+            "value" : "Free, no API key."
           }
         }
       }
@@ -2449,6 +2489,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Microphone access is blocked on this Mac (management profile or parental controls)."
+          }
+        }
+      }
+    },
+    "L'adresse du serveur local doit être sur ce Mac, par exemple %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The local server address must be on this Mac, for example %@."
           }
         }
       }
@@ -2845,6 +2895,16 @@
         }
       }
     },
+    "Lance toi-même un serveur compatible OpenAI sur ce Mac (llama-server, LM Studio, MLX…). Le texte lui est envoyé : choisis un modèle qui tourne sur ton Mac pour qu'il y reste." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Start an OpenAI-compatible server on this Mac yourself (llama-server, LM Studio, MLX…). The text is sent to it: choose a model that runs on your Mac to keep it there."
+          }
+        }
+      }
+    },
     "Langue" : {
       "localizations" : {
         "en" : {
@@ -2861,6 +2921,116 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Audio language"
+          }
+        }
+      }
+    },
+    "Le modèle de ton choix, sur un serveur que tu lances" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The model of your choice, on a server you start"
+          }
+        }
+      }
+    },
+    "Le modèle local n'arrive pas au bout de ses réponses. Essaie un autre modèle, ou agrandis sa fenêtre de contexte." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The local model can't finish its answers. Try another model, or enlarge its context window."
+          }
+        }
+      }
+    },
+    "Le serveur local demande une clé. Relance-le sans clé, puis réessaie." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The local server asks for a key. Restart it without a key, then try again."
+          }
+        }
+      }
+    },
+    "Le serveur local n'a aucun modèle. Charge un modèle, puis réessaie." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The local server has no model. Load a model, then try again."
+          }
+        }
+      }
+    },
+    "Le serveur local n'a pas répondu à temps. Essaie un modèle plus léger." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The local server didn't respond in time. Try a lighter model."
+          }
+        }
+      }
+    },
+    "Le serveur local propose plusieurs modèles. Indique lequel utiliser dans Réglages › Relecture." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The local server offers several models. Enter the one to use in Settings › Review."
+          }
+        }
+      }
+    },
+    "Le serveur local s'est arrêté pendant la réponse. Relance-le, puis réessaie." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The local server stopped while responding. Restart it, then try again."
+          }
+        }
+      }
+    },
+    "Le serveur répond : %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The server is responding: %@"
+          }
+        }
+      }
+    },
+    "Le serveur répond, mais n'a aucun modèle." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The server is responding, but has no model."
+          }
+        }
+      }
+    },
+    "Le serveur répond, mais ne propose pas « %@ »." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The server is responding, but doesn't offer “%@”."
+          }
+        }
+      }
+    },
+    "Le serveur répond, mais propose plusieurs modèles : indique lequel utiliser." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The server responds but offers several models: enter the one to use."
           }
         }
       }
@@ -3001,16 +3171,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "The Apple Intelligence model isn't ready yet (still downloading). Try again in a moment."
-          }
-        }
-      }
-    },
-    "Le modèle de la relecture ajoute la ponctuation et les paragraphes, sans changer un mot." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The review model adds punctuation and paragraphs without changing a word."
           }
         }
       }
@@ -3627,6 +3787,16 @@
         }
       }
     },
+    "Nom du modèle" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Model name"
+          }
+        }
+      }
+    },
     "Noms des speakers" : {
       "localizations" : {
         "en" : {
@@ -3837,6 +4007,16 @@
         }
       }
     },
+    "pas de liste de modèles" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "no list of models"
+          }
+        }
+      }
+    },
     "Pas encore de relecture." : {
       "localizations" : {
         "en" : {
@@ -3963,12 +4143,12 @@
         }
       }
     },
-    "Ponctuation et paragraphes par %@, le modèle de la relecture. Maintiens ⌥ dans la vue Propre pour voir les mots retirés." : {
+    "Ponctuation et paragraphes par %@. Maintiens ⌥ dans la vue Propre pour voir les mots retirés." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Punctuation and paragraphs by %@, the review model. Hold ⌥ in the Clean view to see removed words."
+            "value" : "Punctuation and paragraphs by %@. Hold ⌥ in the Clean view to see removed words."
           }
         }
       }
@@ -4851,6 +5031,26 @@
         }
       }
     },
+    "Serveur local" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Local server"
+          }
+        }
+      }
+    },
+    "Serveur local (sur ton Mac)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Local server (on your Mac)"
+          }
+        }
+      }
+    },
     "Seul le son de l'appel a été enregistré. Vérifie que ton micro n'est pas coupé et qu'Earfox y a accès." : {
       "localizations" : {
         "en" : {
@@ -5221,6 +5421,16 @@
         }
       }
     },
+    "Tester" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Test"
+          }
+        }
+      }
+    },
     "Texte" : {
       "localizations" : {
         "en" : {
@@ -5297,6 +5507,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Your microphone stayed silent"
+          }
+        }
+      }
+    },
+    "Ton modèle" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your model"
           }
         }
       }
@@ -5707,6 +5927,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "In Use"
+          }
+        }
+      }
+    },
+    "Utilisé pour la mise en forme. Clique pour l'utiliser aussi pour la relecture." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Used for formatting. Click to use it for review too."
+          }
+        }
+      }
+    },
+    "Utilisé pour la relecture" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Used for review"
           }
         }
       }
@@ -6290,6 +6530,16 @@
         }
       }
     },
+    "« %@ » n'est plus proposé : la relecture est en pause. Choisis un autre modèle ci-dessous." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“%@” is no longer available: review is paused. Choose another model below."
+          }
+        }
+      }
+    },
     "« %@ » n'est plus proposé : la relecture et la mise en forme sont en pause. Choisis un autre modèle ci-dessous." : {
       "localizations" : {
         "en" : {
@@ -6312,6 +6562,16 @@
     },
     "·" : {
       "shouldTranslate" : false
+    },
+    "À remplir si le serveur en propose plusieurs" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Needed if the server offers several"
+          }
+        }
+      }
     },
     "À vérifier" : {
       "localizations" : {

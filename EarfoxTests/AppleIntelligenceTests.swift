@@ -33,7 +33,7 @@ struct AppleIntelligenceTests {
         // Taille des blocs : seulement pour le modèle à petite fenêtre, entre 400 et 600 mots.
         let size = try #require(apple.maxWordsPerRequest)
         #expect((400...600).contains(size))
-        #expect(LLMCatalog.models.filter { $0.provider != .appleIntelligence }.allSatisfy { $0.maxWordsPerRequest == nil })
+        #expect(LLMCatalog.models.filter(\.provider.requiresKey).allSatisfy { $0.maxWordsPerRequest == nil })
     }
 
     // MARK: - Prêt sans clé

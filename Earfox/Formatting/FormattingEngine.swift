@@ -301,7 +301,7 @@ nonisolated struct FormattingEngine: Sendable {
         let request = LLMRequest(
             system: FormattingPrompt.system,
             prompt: FormattingPrompt.userMessage(turns: Self.promptTurns(block, turns: turns, languageCode: languageCode), languageCode: languageCode),
-            maxOutputTokens: maxOutputTokens
+            maxOutputTokens: min(maxOutputTokens, client.model.maxOutputTokens ?? maxOutputTokens)
         )
         let turnNumbers = Set(block.parts.map { $0.turn + 1 })
         var attempt = 1

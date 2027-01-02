@@ -9,6 +9,7 @@ struct ReviewSettingsView: View {
     @Environment(FormattingCoordinator.self) private var formatter
     @Environment(GlossaryStore.self) private var glossary
     @AppStorage(ReviewSettings.modelKey) private var modelID = LLMCatalog.defaultModelID
+    @AppStorage(FormattingSettings.modelKey) private var formattingModelID = ""
     @AppStorage(ReviewSettings.autoRunKey) private var autoRun = ReviewSettings.autoRunDefault
     @State private var editor: GlossaryEditorRequest?
 
@@ -21,22 +22,15 @@ struct ReviewSettingsView: View {
         Form {
             Section {
                 Picker("Modèle", selection: $modelID) {
-                    if model.isRetired {
-                        Text(Self.pickerLabel(model, readiness: .retired))
-                            .tag(model.id)
-                    }
-                    ForEach(Self.providers) { provider in
-                        Section(Self.groupTitle(provider)) {
-                            ForEach(LLMCatalog.models.filter { $0.provider == provider }) { option in
-                                Text(Self.pickerLabel(option, readiness: readiness[provider] ?? .ready))
-                                    .tag(option.id)
-                            }
-                        }
-                    }
+                    ModelOptions(selected: model, readiness: readiness)
                 }
 
                 ModelStatusRow(model: model, readiness: model.isRetired ? .retired : readiness[model.provider] ?? .ready) {
                     openPane(.apiKeys)
+                }
+
+                if model.provider == .localServer {
+                    LocalServerFields(onChange: refreshModels)
                 }
 
                 Toggle("Relire automatiquement après la transcription", isOn: $autoRun)
@@ -47,7 +41,10 @@ struct ReviewSettingsView: View {
                     .foregroundStyle(.secondary)
             }
 
-            FormattingSettingsSection(model: model)
+            FormattingSettingsSection(
+                reviewModel: model, readiness: readiness, modelID: $formattingModelID,
+                onServerChange: refreshModels, addKey: { openPane(.apiKeys) }
+            )
 
             Section {
                 if glossary.entries.isEmpty {
@@ -87,11 +84,7 @@ struct ReviewSettingsView: View {
         }
         .formStyle(.grouped)
         .animation(Theme.spring, value: glossary.entries)
-        .onChange(of: modelID) {
-            // La relecture et la mise en forme (même modèle) réévaluent le modèle choisi et sa clé.
-            reviewer.keysRevision += 1
-            formatter.keysRevision += 1
-        }
+        .onChange(of: [modelID, formattingModelID], refreshModels)
         .sheet(item: $editor) { request in
             GlossaryEntryEditor(entry: request.entry) { term, misheard, note in
                 withAnimation(Theme.spring) {
@@ -108,16 +101,24 @@ struct ReviewSettingsView: View {
         }
     }
 
-    /// Fournisseurs dans l'ordre du catalogue.
-    private static var providers: [APIProvider] {
-        var list: [APIProvider] = []
-        for model in LLMCatalog.models where !list.contains(model.provider) { list.append(model.provider) }
-        return list
+    /// La relecture et la mise en forme réévaluent leur modèle et ce qui lui manque.
+    private func refreshModels() {
+        reviewer.keysRevision += 1
+        formatter.keysRevision += 1
     }
 
-    /// Titre du groupe de modèles : le fournisseur, ou « Sur ton Mac » pour un modèle sans clé.
-    private static func groupTitle(_ provider: APIProvider) -> String {
-        provider.requiresKey ? provider.displayName : String(localized: "Sur ton Mac")
+    /// Modèles du menu, dans l'ordre du catalogue : un groupe par fournisseur en ligne, puis « Sur ton Mac ».
+    static var modelGroups: [(title: String, models: [LLMModel])] {
+        var groups: [(title: String, models: [LLMModel])] = []
+        for model in LLMCatalog.models {
+            let title = model.provider.requiresKey ? model.provider.displayName : String(localized: "Sur ton Mac")
+            if let index = groups.firstIndex(where: { $0.title == title }) {
+                groups[index].models.append(model)
+            } else {
+                groups.append((title, [model]))
+            }
+        }
+        return groups
     }
 
     /// Nom du modèle dans le menu, avec ce qui lui manque.
@@ -149,15 +150,56 @@ struct ReviewSettingsView: View {
     }
 }
 
-/// Réglages de la mise en forme (vue Propre) : les tics de langage, et ce qui est retiré ou gardé.
-/// Le modèle est celui de la relecture.
+/// Les modèles du catalogue dans un menu, par groupe, avec ce qui manque à chacun. Un modèle choisi autrefois et
+/// retiré depuis reste affiché.
+private struct ModelOptions: View {
+    let selected: LLMModel
+    let readiness: [APIProvider: LLMReadiness]
+
+    var body: some View {
+        if selected.isRetired {
+            Text(ReviewSettingsView.pickerLabel(selected, readiness: .retired))
+                .tag(selected.id)
+        }
+        ForEach(ReviewSettingsView.modelGroups, id: \.title) { group in
+            Section(group.title) {
+                ForEach(group.models) { option in
+                    Text(ReviewSettingsView.pickerLabel(option, readiness: readiness[option.provider] ?? .ready))
+                        .tag(option.id)
+                }
+            }
+        }
+    }
+}
+
+/// Réglages de la mise en forme (vue Propre) : le modèle (celui de la relecture, ou un autre), les tics de langage,
+/// et ce qui est retiré ou gardé.
 struct FormattingSettingsSection: View {
-    let model: LLMModel
+    let reviewModel: LLMModel
+    let readiness: [APIProvider: LLMReadiness]
+    /// Identifiant du modèle choisi ; vide : comme la relecture.
+    @Binding var modelID: String
+    /// Appelé quand l'adresse ou le modèle du serveur local change.
+    var onServerChange: () -> Void
+    var addKey: () -> Void
 
     @AppStorage(FormattingSettings.removeLexicalTicsKey) private var removeLexicalTics = false
 
     var body: some View {
+        let model = FormattingSettings.selectedModel(id: modelID, reviewModel: reviewModel)
         Section {
+            Picker("Modèle", selection: $modelID) {
+                Text("Comme la relecture")
+                    .tag("")
+                ModelOptions(selected: model, readiness: readiness)
+            }
+            // Comme la relecture : son état est déjà affiché plus haut.
+            if !modelID.isEmpty {
+                ModelStatusRow(model: model, readiness: model.isRetired ? .retired : readiness[model.provider] ?? .ready, addKey: addKey)
+                if model.provider == .localServer, reviewModel.provider != .localServer {
+                    LocalServerFields(onChange: onServerChange)
+                }
+            }
             Toggle(isOn: $removeLexicalTics) {
                 Text("Retirer les tics de langage")
                 Text("du coup, en fait, genre, tu vois…")
@@ -173,7 +215,7 @@ struct FormattingSettingsSection: View {
         } header: {
             Text("Mise en forme")
         } footer: {
-            Text("Ponctuation et paragraphes par \(model.displayName), le modèle de la relecture. Maintiens ⌥ dans la vue Propre pour voir les mots retirés.")
+            Text("Ponctuation et paragraphes par \(model.displayName). Maintiens ⌥ dans la vue Propre pour voir les mots retirés.")
                 .foregroundStyle(.secondary)
         }
     }

@@ -10,7 +10,8 @@ import Testing
 ///     TEST_RUNNER_EARFOX_REVIEW_MODEL=openAI/gpt-5-mini \
 ///     xcodebuild test-without-building … -only-testing:EarfoxTests/ReviewLiveTests
 ///
-/// `EARFOX_REVIEW_MODEL` : identifiant du catalogue (`LLMModel.id`), GPT-5 mini par défaut.
+/// `EARFOX_REVIEW_MODEL` : identifiant du catalogue (`LLMModel.id`), GPT-5 mini par défaut. Sans clé ni coût avec
+/// `localServer/default` (serveur lancé sur le port 8080) ou `appleIntelligence/on-device`.
 /// Les propositions et la consommation sont imprimées (lignes `REVIEW|`) ; la clé, jamais.
 @Suite("Relecture : test réel")
 struct ReviewLiveTests {
@@ -102,9 +103,11 @@ struct ReviewLiveTests {
         .timeLimit(.minutes(5))
     )
     func live() async throws {
-        let key = try #require(Self.environment["OPENAI_API_KEY"].flatMap { $0.isEmpty ? nil : $0 }, "OPENAI_API_KEY absente")
         let modelID = Self.environment["EARFOX_REVIEW_MODEL"].flatMap { $0.isEmpty ? nil : $0 } ?? "openAI/gpt-5-mini"
         let model = try #require(LLMCatalog.model(id: modelID), "Modèle inconnu : \(modelID)")
+        let key = model.provider.requiresKey
+            ? try #require(Self.environment["OPENAI_API_KEY"].flatMap { $0.isEmpty ? nil : $0 }, "OPENAI_API_KEY absente")
+            : ""
         let (transcript, located) = try Self.transcript()
 
         let client = UsageRecorder(LLMCatalog.makeClient(for: model, apiKey: key))

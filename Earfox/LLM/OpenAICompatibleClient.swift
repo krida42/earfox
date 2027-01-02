@@ -1,11 +1,11 @@
 import Foundation
 
-/// Client des API au format Chat Completions d'OpenAI : OpenAI et DeepSeek.
+/// Client des API au format Chat Completions d'OpenAI : OpenAI, DeepSeek et les serveurs locaux « compatibles OpenAI ».
 /// Doc : POST <base>/chat/completions, en-tête `Authorization: Bearer`.
 ///
 /// Chat Completions plutôt que Responses : OpenAI documente les deux (ses modèles GPT y sont servis,
 /// avec la sortie structurée), et c'est le seul format commun à OpenAI, DeepSeek et aux serveurs
-/// « compatibles OpenAI » prévus plus tard.
+/// « compatibles OpenAI ».
 ///
 /// Ce que disent les docs (consultées en décembre 2026) :
 /// - OpenAI : `max_completion_tokens` (réflexion comprise ; `max_tokens` est déprécié et refusé par les
@@ -19,17 +19,22 @@ import Foundation
 ///   La réflexion est active par défaut et reste active (la relecture demande du jugement, et DeepSeek
 ///   coûte peu) ; la référence de l'API fait passer le `max_tokens` par défaut de 8K à 64K quand elle
 ///   l'est, signe que la réflexion entre dans ce plafond : il vaut donc au moins `deepSeekMinimumMaxTokens`.
-/// Aucun paramètre d'échantillonnage n'est envoyé (les modèles qui raisonnent les refusent ou les ignorent).
+/// - Serveur local (`LocalServer`) : ni clé ni en-tête `Authorization`, `max_tokens`, et le schéma au format d'OpenAI ;
+///   un serveur qui l'ignore s'en remet à la consigne, qui décrit déjà le JSON attendu.
+/// Aucun paramètre d'échantillonnage n'est envoyé aux services en ligne (les modèles qui raisonnent les refusent ou
+/// les ignorent) ; un serveur local reçoit `temperature: 0`, pour une relecture stable, et la demande de ne pas réfléchir.
 nonisolated struct OpenAICompatibleClient: LLMClient {
     /// Fournisseur au format OpenAI.
     nonisolated enum Flavor: Sendable {
         case openAI
         case deepSeek
+        case localServer
 
         var provider: APIProvider {
             switch self {
             case .openAI: .openAI
             case .deepSeek: .deepSeek
+            case .localServer: .localServer
             }
         }
 
@@ -37,6 +42,7 @@ nonisolated struct OpenAICompatibleClient: LLMClient {
             switch self {
             case .openAI: URL(string: "https://api.openai.com/v1/chat/completions")!
             case .deepSeek: URL(string: "https://api.deepseek.com/chat/completions")!
+            case .localServer: URL(string: LocalServer.defaultAddress + "/chat/completions")!
             }
         }
 
@@ -44,14 +50,14 @@ nonisolated struct OpenAICompatibleClient: LLMClient {
         var maxTokensField: String {
             switch self {
             case .openAI: "max_completion_tokens"
-            case .deepSeek: "max_tokens"
+            case .deepSeek, .localServer: "max_tokens"
             }
         }
 
         /// Vrai si l'API impose un schéma JSON à la réponse ; sinon mode JSON et schéma dans la consigne.
         var supportsJSONSchema: Bool {
             switch self {
-            case .openAI: true
+            case .openAI, .localServer: true
             case .deepSeek: false
             }
         }
@@ -63,6 +69,8 @@ nonisolated struct OpenAICompatibleClient: LLMClient {
     private let session: URLSession
     private let endpoint: URL
     private let retryPolicy: LLMRetryPolicy
+    /// Le serveur local, pour `flavor == .localServer`.
+    private let server: LocalServer?
 
     /// - Parameters:
     ///   - endpoint: celui du fournisseur par défaut ; un faux serveur dans les tests.
@@ -81,6 +89,18 @@ nonisolated struct OpenAICompatibleClient: LLMClient {
         self.session = session
         self.endpoint = endpoint ?? flavor.endpoint
         self.retryPolicy = retryPolicy
+        server = nil
+    }
+
+    /// Client d'un serveur local, sans clé.
+    init(model: LLMModel, server: LocalServer, session: URLSession = LocalServer.session, retryPolicy: LLMRetryPolicy = .standard) {
+        self.model = model
+        flavor = .localServer
+        apiKey = ""
+        self.session = session
+        endpoint = server.chatCompletionsURL
+        self.retryPolicy = retryPolicy
+        self.server = server
     }
 
     func complete(_ request: LLMRequest) async throws -> LLMResponse {
@@ -89,10 +109,11 @@ nonisolated struct OpenAICompatibleClient: LLMClient {
 
     @concurrent
     private func run(_ request: LLMRequest) async throws -> LLMResponse {
-        guard !apiKey.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else {
+        guard !flavor.provider.requiresKey || !apiKey.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else {
             throw LLMError.missingAPIKey(flavor.provider)
         }
-        let urlRequest = try makeURLRequest(request)
+        let modelName = try await server?.resolvedModelName(session: session)
+        let urlRequest = try makeURLRequest(request, modelID: modelName)
         // DeepSeek remplace un JSON raté par des espaces : une réponse vide mérite un nouvel essai.
         var blankRetries = flavor == .deepSeek ? 1 : 0
         while true {
@@ -113,16 +134,19 @@ nonisolated struct OpenAICompatibleClient: LLMClient {
 
     // MARK: - Requête
 
-    func makeURLRequest(_ request: LLMRequest) throws -> URLRequest {
+    /// `modelID` : nom du modèle du serveur local ; celui du catalogue sinon.
+    func makeURLRequest(_ request: LLMRequest, modelID: String? = nil) throws -> URLRequest {
         var urlRequest = URLRequest(url: endpoint)
         urlRequest.httpMethod = "POST"
-        urlRequest.setValue("Bearer \(apiKey)", forHTTPHeaderField: "Authorization")
+        if !apiKey.isEmpty {
+            urlRequest.setValue("Bearer \(apiKey)", forHTTPHeaderField: "Authorization")
+        }
         urlRequest.setValue("application/json", forHTTPHeaderField: "Content-Type")
         urlRequest.setValue("application/json", forHTTPHeaderField: "Accept")
         // Réponse d'un bloc : rien n'arrive tant que le modèle réfléchit.
         urlRequest.timeoutInterval = LLMHTTP.timeout
         urlRequest.httpBody = try JSONSerialization.data(
-            withJSONObject: Self.body(for: request, modelID: model.modelID, flavor: flavor)
+            withJSONObject: Self.body(for: request, modelID: modelID ?? model.modelID, flavor: flavor)
         )
         return urlRequest
     }
@@ -154,7 +178,7 @@ nonisolated struct OpenAICompatibleClient: LLMClient {
         messages.append(["role": "user", "content": request.prompt])
 
         let maxTokens = switch flavor {
-        case .openAI: request.maxOutputTokens
+        case .openAI, .localServer: request.maxOutputTokens
         case .deepSeek: max(request.maxOutputTokens, deepSeekMinimumMaxTokens)
         }
         var body: [String: Any] = [
@@ -164,6 +188,14 @@ nonisolated struct OpenAICompatibleClient: LLMClient {
         ]
         if let responseFormat {
             body["response_format"] = responseFormat
+        }
+        if flavor == .localServer {
+            body["temperature"] = 0
+            // Réflexion coupée : active par défaut avec certains modèles (Gemma 4, Qwen…), elle épuise le plafond de
+            // la réponse avant le premier mot utile. Le premier champ vaut pour llama-server et MLX, le second pour
+            // Ollama ; chacun ignore celui qu'il ne connaît pas.
+            body["chat_template_kwargs"] = ["enable_thinking": false]
+            body["reasoning_effort"] = "none"
         }
         return body
     }
@@ -191,7 +223,13 @@ nonisolated struct OpenAICompatibleClient: LLMClient {
     // MARK: - Réponse
 
     private func send(_ request: URLRequest) async throws -> LLMResponse {
-        let (data, response) = try await session.data(for: request)
+        let data: Data
+        let response: URLResponse
+        do {
+            (data, response) = try await session.data(for: request)
+        } catch let error as URLError where server != nil && !Task.isCancelled {
+            throw server?.networkFailure(error) ?? error
+        }
         guard let http = response as? HTTPURLResponse else {
             throw LLMError.invalidResponse(String(localized: "pas de réponse HTTP"))
         }

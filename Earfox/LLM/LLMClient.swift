@@ -1,8 +1,8 @@
 import Foundation
 
-// Contrat commun des LLM (étape 2). Les clients concrets (Anthropic, OpenAI, DeepSeek, Apple Intelligence) sont
-// dans ce dossier ; la relecture (`Earfox/Review`) et la mise en forme (`Earfox/Formatting`) ne parlent qu'à ce
-// protocole.
+// Contrat commun des LLM (étape 2). Les clients concrets (Anthropic, OpenAI, DeepSeek, Apple Intelligence,
+// serveur local) sont dans ce dossier ; la relecture (`Earfox/Review`) et la mise en forme (`Earfox/Formatting`)
+// ne parlent qu'à ce protocole.
 
 /// Un modèle de langage proposé dans les réglages.
 nonisolated struct LLMModel: Hashable, Identifiable, Sendable {
@@ -15,26 +15,30 @@ nonisolated struct LLMModel: Hashable, Identifiable, Sendable {
     var displayName: String
     /// Une ligne pour aider à choisir, par exemple "Le plus fiable".
     var detail: String
-    /// Mots de transcription au plus par demande, pour un modèle à petite fenêtre de contexte (Apple Intelligence) ;
+    /// Mots de transcription au plus par demande, pour un modèle sur le Mac (Apple Intelligence, serveur local) ;
     /// nil pour les modèles en ligne, dont la fenêtre ne limite pas les blocs. La relecture et la mise en forme
-    /// découpent en blocs plus petits que leur taille habituelle si besoin, et la relecture passe alors à sa
-    /// consigne courte (`ReviewPrompt.Style.compact`).
+    /// découpent en blocs plus petits que leur taille habituelle si besoin.
     var maxWordsPerRequest: Int?
+    /// Plafond de la réponse, s'il est plus bas que celui de la demande ; nil pour ne rien changer.
+    var maxOutputTokens: Int?
     /// Vrai pour un modèle choisi autrefois qui n'est plus au catalogue (`ReviewSettings.selectedModel`) : jamais
     /// prêt (`LLMReadiness.retired`), pour ne jamais dépenser en douce sur un autre modèle.
     var isRetired = false
 
-    init(provider: APIProvider, modelID: String, displayName: String, detail: String, maxWordsPerRequest: Int? = nil) {
+    init(provider: APIProvider, modelID: String, displayName: String, detail: String, maxWordsPerRequest: Int? = nil,
+         maxOutputTokens: Int? = nil) {
         self.provider = provider
         self.modelID = modelID
         self.displayName = displayName
         self.detail = detail
         self.maxWordsPerRequest = maxWordsPerRequest
+        self.maxOutputTokens = maxOutputTokens
     }
 }
 
 /// Ce qui manque pour qu'un modèle réponde, ou `.ready`. Un modèle en ligne demande sa clé ; Apple Intelligence
-/// demande que le système soit prêt (`SystemLanguageModel.default.availability == .available`).
+/// demande que le système soit prêt (`SystemLanguageModel.default.availability == .available`) ; le serveur local,
+/// une adresse sur ce Mac.
 nonisolated enum LLMReadiness: Equatable, Sendable {
     case ready
     case missingKey(APIProvider)
@@ -46,6 +50,8 @@ nonisolated enum LLMReadiness: Equatable, Sendable {
     case modelNotReady
     /// Apple Intelligence indisponible pour une autre raison.
     case unavailable
+    /// L'adresse du serveur local n'est pas celle d'un serveur sur ce Mac.
+    case invalidLocalServerAddress
     /// Le modèle choisi n'est plus proposé (`LLMModel.isRetired`) : il faut en choisir un autre.
     case retired
 
@@ -71,6 +77,8 @@ nonisolated enum LLMReadiness: Equatable, Sendable {
             .modelUnavailable(String(localized: "Le modèle d'Apple Intelligence n'est pas encore prêt (téléchargement en cours). Réessaie dans un moment."))
         case .unavailable:
             .modelUnavailable(String(localized: "Apple Intelligence n'est pas disponible pour le moment."))
+        case .invalidLocalServerAddress:
+            .modelUnavailable(String(localized: "L'adresse du serveur local doit être sur ce Mac, par exemple \(LocalServer.defaultAddress)."))
         case .retired:
             .modelUnavailable(String(localized: "Ce modèle n'est plus proposé, choisis-en un autre dans Réglages › Relecture."))
         }
@@ -147,7 +155,7 @@ nonisolated enum LLMError: LocalizedError, Equatable {
     case truncated
     /// Réponse illisible.
     case invalidResponse(String)
-    /// Modèle sur le Mac inutilisable (Apple Intelligence désactivée, langue non prise en charge…) ; le texte dit
+    /// Modèle sur le Mac inutilisable (Apple Intelligence désactivée, serveur local éteint…) ; le texte dit
     /// pourquoi. Réessayer n'y change rien.
     case modelUnavailable(String)
 

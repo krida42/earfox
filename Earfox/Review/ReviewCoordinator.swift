@@ -278,10 +278,11 @@ final class ReviewCoordinator {
     ///   écartée : un refus empêche qu'une correction revienne s'appliquer d'office, même citée autrement ;
     /// - les décisions sans nouvelle proposition sont gardées telles quelles ;
     /// - sur les tours non relus cette fois (`unreviewed`), les propositions en attente sont gardées aussi.
-    /// Le modèle local d'Apple est moins précis : ses corrections ne s'appliquent d'office que si elles
-    /// rétablissent un terme du glossaire ; les autres deviennent des suggestions (rien n'est appliqué en douce).
+    /// Un modèle sur le Mac (Apple Intelligence, serveur local) est moins précis : ses corrections ne s'appliquent
+    /// d'office que si elles rétablissent un terme du glossaire ; les autres deviennent des suggestions (rien n'est
+    /// appliqué en douce).
     static func applyingModelCaution(_ items: [ReviewItem], model: LLMModel, glossary: [GlossaryEntry]) -> [ReviewItem] {
-        guard model.provider == .appleIntelligence else { return items }
+        guard !model.provider.requiresKey else { return items }
         let terms = Set(glossary.map { GlossaryStore.key($0.term) })
         return items.map { item in
             guard item.level == .correction else { return item }

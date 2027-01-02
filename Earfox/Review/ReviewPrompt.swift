@@ -9,7 +9,8 @@ import Foundation
 ///
 /// Deux versions de la consigne : complète pour les modèles en ligne, courte (`Style.compact`) pour un modèle à
 /// petite fenêtre de contexte comme Apple Intelligence (4 096 jetons en tout), avec moins de glossaire et de
-/// contexte. Les règles et le format de réponse sont les mêmes.
+/// contexte. Les règles et le format de réponse sont les mêmes. Une troisième, `Style.brief`, est la consigne complète
+/// avec une réponse réduite à l'essentiel, pour un serveur local.
 nonisolated enum ReviewPrompt {
     /// Version de la consigne.
     enum Style: Sendable {
@@ -17,10 +18,16 @@ nonisolated enum ReviewPrompt {
         case full
         /// Consigne courte, glossaire et contexte bornés (`Compact`) : pour une petite fenêtre de contexte.
         case compact
+        /// Consigne complète, mais ni raison, ni question, ni alternatives, ni terme de glossaire dans la réponse.
+        /// Écrire est ce qui prend du temps à un modèle sur le Mac. Mesuré avec Gemma 4 12B sur des
+        /// dialogues inventés : deux fois plus rapide, et plus d'erreurs trouvées.
+        case brief
 
-        /// Courte pour un modèle qui limite la taille des demandes (`LLMModel.maxWordsPerRequest`).
+        /// `brief` pour un serveur local ; sinon courte pour un modèle qui limite la taille des demandes
+        /// (`LLMModel.maxWordsPerRequest`).
         static func `for`(_ model: LLMModel) -> Style {
-            model.maxWordsPerRequest == nil ? .full : .compact
+            if model.provider == .localServer { return .brief }
+            return model.maxWordsPerRequest == nil ? .full : .compact
         }
     }
 
@@ -68,6 +75,7 @@ nonisolated enum ReviewPrompt {
     ) -> String {
         var text = switch style {
         case .full: rules(interfaceLanguage: interfaceLanguage)
+        case .brief: briefRules(interfaceLanguage: interfaceLanguage)
         case .compact: compactRules(interfaceLanguage: interfaceLanguage)
         }
         if let language = languageName(audioLanguageCode) {
@@ -149,6 +157,19 @@ nonisolated enum ReviewPrompt {
         """
     }
 
+    /// Les règles complètes, sans les champs absents de `briefJSONSchema`.
+    static func briefRules(interfaceLanguage: String) -> String {
+        // « - "question": the words are… » décrit le niveau, pas le champ : gardé.
+        let dropped = ["- \"reason\":", "- \"question\": for", "- \"alternatives\":", "- \"glossary_term\":"]
+        return rules(interfaceLanguage: interfaceLanguage)
+            .split(separator: "\n", omittingEmptySubsequences: false)
+            .filter { line in !dropped.contains { line.hasPrefix($0) } }
+            .joined(separator: "\n")
+            .replacing(" Ask the user a short question; they will listen to the passage again.", with: " The user will listen to the passage again.")
+            .replacing(#" and up to 2 other possibilities in "alternatives""#, with: "")
+            .replacing(#","reason":"…","question":"","alternatives":[],"glossary_term":"""#, with: "")
+    }
+
     /// Les règles de la consigne courte : les mêmes interdits et le même format de réponse, sans les explications,
     /// avec une marche à suivre et un exemple résolu. ~770 jetons au lieu de 1 370.
     ///
@@ -212,7 +233,7 @@ nonisolated enum ReviewPrompt {
     /// sur « les erreurs seulement » et les en-têtes de tour n'ont pas l'heure (~4 jetons de moins par tour).
     static func userMessage(turns: [Turn], style: Style = .full) -> String {
         let request = switch style {
-        case .full:
+        case .full, .brief:
             "Proofread the turns of this transcript that are not marked \"context only\"."
         case .compact:
             "Find the misheard words in this transcript (never in turns marked \"context only\"). Report only the errors; if there is none, answer {\"items\":[]}."
@@ -247,7 +268,7 @@ nonisolated enum ReviewPrompt {
 
     private static func turnBlock(_ turn: Turn, style: Style) -> String {
         var header = "[\(turn.number)] \(neutralized(turn.speaker))"
-        if style == .full { header += " \(timestamp(turn.start))" }
+        if style != .compact { header += " \(timestamp(turn.start))" }
         if turn.isContextOnly { header += " — context only" }
         let text = turn.text.isEmpty ? untranscribedMark : neutralized(turn.text)
         return header + "\n" + text
@@ -287,6 +308,36 @@ nonisolated enum ReviewPrompt {
     }
 
     // MARK: - Schéma
+
+    /// Le schéma qui va avec la consigne.
+    static func jsonSchema(for style: Style) -> String {
+        style == .brief ? briefJSONSchema : jsonSchema
+    }
+
+    /// Schéma de `Style.brief` : de quoi trouver les mots et les corriger.
+    static let briefJSONSchema = """
+    {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "segment": { "type": "integer" },
+              "quote": { "type": "string" },
+              "replacement": { "type": "string" },
+              "level": { "type": "string", "enum": ["correction", "suggestion", "question"] }
+            },
+            "required": ["segment", "quote", "replacement", "level"],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": ["items"],
+      "additionalProperties": false
+    }
+    """
 
     /// Schéma JSON de la réponse, compatible avec la sortie structurée stricte d'OpenAI et d'Anthropic :
     /// tous les champs requis, aucun champ en plus, pas de null (chaînes vides à la place).
