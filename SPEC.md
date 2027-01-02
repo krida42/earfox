@@ -57,7 +57,7 @@ Whisper can stop before the end, return nothing at all, switch language from one
 ## LLM review
 
 - **Trigger**: automatic after each transcription if the chosen model has its key ("Review automatically after transcription" setting, on by default). Otherwise, a "Review" button in the header.
-- **Models**: Claude Opus 5.5 by default; Claude Fable 5.2, Claude Sonnet 5.5, Claude Haiku 5.5, GPT-6.2 Astra, GPT-6.2 Sol, GPT-5 mini, DeepSeek V4 Pro, and Apple Intelligence (on the Mac, no key, small context window) are also available. MLX (downloaded local LLMs): later, as it needs the Metal toolchain to build.
+- **Models**: Claude Opus 5.5 by default; Claude Opus 5.6, Claude Fable 5.2, Claude Sonnet 5.5, Claude Sonnet 5.6, Claude Haiku 5.5, GPT-6.2 Astra, GPT-6.2 Sol, GPT-5 mini, DeepSeek V4 Pro, and Apple Intelligence (on the Mac, no key, small context window) are also available. MLX (downloaded local LLMs): later, as it needs the Metal toolchain to build.
 - **Retired model**: a previously chosen model that is no longer offered is never silently replaced by the default (which may cost more): it stays selected but "not ready", with a message asking to choose another one. Nothing is sent until another model is chosen.
 - **What the LLM fixes**: misheard words (proper nouns, jargon, homophones, cut-off words), obvious inconsistencies. **Never**: rewording, fixing the grammar of spoken language, removing verbal tics (that is formatting), translating, changing speakers, touching untranscribed passages.
 - **A separate layer**: `review.json`, next to `transcript.raw.json`. Each proposal keeps the original text. Transcribing again archives the review (`review-<date>.json`); the confirmation sheet says so beforehand. Decisions whose text comes back identical, at the same moment (within 1 s) and in a single place, are carried over to the new version; all its turns are then "not reviewed", and the next review (automatic or manual) keeps those decisions.
@@ -108,7 +108,7 @@ Whisper can stop before the end, return nothing at all, switch language from one
 |---|---|---|
 | Transcription | WhisperKit (Whisper large-v3-turbo and smaller); Parakeet v3 through FluidAudio (later); Apple SpeechAnalyzer (later) | ElevenLabs Scribe v3; OpenAI gpt-4o-transcribe-diarize (retired by OpenAI on February 26, 2027; as of December 2026 its replacement, `gpt-transcribe`, does not separate voices) |
 | Diarization | FluidAudio | Included in Scribe and OpenAI |
-| LLM | Apple Intelligence (Foundation Models); MLX Swift later (needs the Metal toolchain) | Anthropic (Claude Opus 5.5 by default, Fable 5.2, Sonnet 5.5, Haiku 5.5), OpenAI (GPT-6.2 Astra and Sol, GPT-5 mini), DeepSeek (V4 Pro) |
+| LLM | Apple Intelligence (Foundation Models); MLX Swift later (needs the Metal toolchain) | Anthropic (Claude Opus 5.5 by default, Opus 5.6, Fable 5.2, Sonnet 5.5, Sonnet 5.6, Haiku 5.5), OpenAI (GPT-6.2 Astra and Sol, GPT-5 mini), DeepSeek (V4 Pro) |
 
 Recommended chain: **Scribe → Claude**.
 

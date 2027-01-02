@@ -3953,6 +3953,16 @@
         }
       }
     },
+    "Plus récent que le 5.5, au même prix" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Newer than 5.5, same price"
+          }
+        }
+      }
+    },
     "Plus rapide, un peu moins précis." : {
       "localizations" : {
         "en" : {
