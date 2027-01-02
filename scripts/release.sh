@@ -26,7 +26,9 @@ xcodebuild -project Earfox.xcodeproj -scheme Earfox -configuration Release \
 
 APP="$WORK/dd/Build/Products/Release/Earfox.app"
 codesign --verify --deep --strict "$APP"
-if codesign -dvv "$APP" 2>&1 | grep -q '^Authority='; then
+# No pipe to grep -q: it closes the pipe at the first match, and pipefail then hides the match.
+SIGNATURE=$(codesign -dvv "$APP" 2>&1)
+if [[ $SIGNATURE == *Authority=* ]]; then
   echo "The app is signed with a personal certificate: stopping." >&2
   exit 1
 fi
