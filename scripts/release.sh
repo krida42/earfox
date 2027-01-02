@@ -2,6 +2,8 @@
 # Prepares the files of a release to publish on GitHub: scripts/release.sh <output folder>
 # The local (ad hoc) signature is forced: a personal certificate would put its owner's name and email
 # in the app. The build runs in a temporary copy, so that no personal path ends up in it.
+# Xcode adds com.apple.security.get-task-allow to local builds, Release included. It is turned off here: it
+# would let an authorized debugger read the memory of the app (API keys, transcripts).
 set -euo pipefail
 if (( $# != 1 )); then
   echo "Usage: $0 <output folder>" >&2
@@ -18,13 +20,23 @@ cd "$WORK"
 xcodegen generate --quiet
 xcodebuild -project Earfox.xcodeproj -scheme Earfox -configuration Release \
   -destination 'generic/platform=macOS' -derivedDataPath "$WORK/dd" \
-  CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY=- DEVELOPMENT_TEAM= build > "$OUT/build.log" 2>&1 \
+  CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY=- DEVELOPMENT_TEAM= CODE_SIGN_INJECT_BASE_ENTITLEMENTS=NO \
+  build > "$OUT/build.log" 2>&1 \
   || { echo "Build failed: see $OUT/build.log" >&2; exit 1; }
 
 APP="$WORK/dd/Build/Products/Release/Earfox.app"
 codesign --verify --deep --strict "$APP"
 if codesign -dvv "$APP" 2>&1 | grep -q '^Authority='; then
   echo "The app is signed with a personal certificate: stopping." >&2
+  exit 1
+fi
+ENTITLEMENTS=$(codesign -d --entitlements - --xml "$APP" 2>/dev/null)
+if [[ $ENTITLEMENTS == *get-task-allow* ]]; then
+  echo "The app lets debuggers attach to it (get-task-allow): stopping." >&2
+  exit 1
+fi
+if [[ $ENTITLEMENTS != *com.apple.security.device.audio-input* ]]; then
+  echo "The app is missing its microphone entitlement: stopping." >&2
   exit 1
 fi
 if grep -rqaF "$HOME" "$APP"; then
