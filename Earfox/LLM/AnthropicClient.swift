@@ -6,8 +6,8 @@ import Foundation
 /// Ce que dit la doc Anthropic (consultée en décembre 2026) :
 /// - au-delà d'environ 16 000 jetons de sortie, une requête simple risque de dépasser les délais HTTP :
 ///   la réponse est donc toujours lue en flux (SSE), qui envoie aussi des `ping` pendant la réflexion ;
-/// - Claude Opus 5.5 réfléchit toujours : ni `thinking` ni budget ne sont envoyés (refusés), pas plus que
-///   `temperature`, `top_p` ou `top_k` (refusés avec la version d'API 2026-10-21) ;
+/// - Claude Opus 5.5, Opus 5.6 et Sonnet 5.6 réfléchissent toujours : ni `thinking` ni budget ne sont envoyés
+///   (refusés), pas plus que `temperature`, `top_p` ou `top_k` (refusés avec la version d'API 2026-10-21) ;
 /// - sortie structurée par `output_config.format` (`json_schema`) ; le JSON arrive dans le bloc `text` ;
 /// - `stop_reason` "refusal" (refus, réponse 200) et "max_tokens" (réponse coupée) sont à traiter ;
 /// - un manque de crédit répond 402 (`billing_error`) ou 400 « credit balance is too low » ; 529 = surcharge.
@@ -228,7 +228,10 @@ nonisolated struct AnthropicStreamParser {
             throw LLMError.truncated
         case let reason?:
             // tool_use, pause_turn… : rien de tout ça n'est demandé, la réponse n'est pas finie.
-            throw LLMError.invalidResponse(String(localized: "fin de réponse inattendue (\(reason))"))
+            let error = LLMError.invalidResponse(String(localized: "fin de réponse inattendue (\(reason))"))
+            // Claude 5.6 : réponse non conforme au schéma, à jeter ; la même demande peut réussir ensuite.
+            if reason == "schema_enforcement_failed" { throw LLMAttemptFailure(error: error, isRetryable: true) }
+            throw error
         case nil:
             throw LLMError.invalidResponse(String(localized: "fin de réponse inattendue"))
         }

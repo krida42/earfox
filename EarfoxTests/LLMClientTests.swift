@@ -127,6 +127,20 @@ nonisolated struct LLMClientTests {
         #expect(truncated.requests.count == 1)
     }
 
+    @Test("Anthropic : réponse non conforme au schéma (Claude 5.6) → jetée, puis la demande est relancée")
+    func anthropicSchemaFailure() async throws {
+        let failed = AnthropicStream.success(stopReason: "schema_enforcement_failed", texts: ["{"])
+        let mock = MockLLM([.sse(failed), .sse(AnthropicStream.success())])
+        #expect(try await Self.anthropic(mock).complete(Self.request).text.contains("Earfox"))
+        #expect(mock.requests.count == 2)
+
+        let always = MockLLM([.sse(failed), .sse(failed), .sse(failed)])
+        await #expect(throws: LLMError.invalidResponse(String(localized: "fin de réponse inattendue (schema_enforcement_failed)"))) {
+            try await Self.anthropic(always).complete(Self.request)
+        }
+        #expect(always.requests.count == 3)
+    }
+
     @Test("Anthropic : refus, coupure, autre fin, texte vide → jamais un faux succès")
     func anthropicUnexpectedEndings() async {
         let toolUse = MockLLM([.sse(AnthropicStream.success(stopReason: "tool_use"))])
@@ -643,6 +657,22 @@ nonisolated struct LLMClientTests {
             case .elevenLabs:
                 Issue.record("ElevenLabs n'a pas de LLM")
             }
+        }
+    }
+
+    @Test("Catalogue : Claude Opus 5.6 et Sonnet 5.6 au choix, à côté des 5.5 ; le défaut ne change pas")
+    func claude56Models() throws {
+        #expect(LLMCatalog.model(id: "anthropic/claude-opus-5-6")?.displayName == "Claude Opus 5.6")
+        #expect(LLMCatalog.model(id: "anthropic/claude-sonnet-5-6")?.displayName == "Claude Sonnet 5.6")
+        #expect(LLMCatalog.defaultModelID == "anthropic/claude-opus-5-5")
+
+        // Un choix fait avant leur arrivée reste au catalogue, et prêt avec sa clé.
+        let defaults = UserDefaults(suiteName: "earfox-claude56-\(UUID().uuidString)")!
+        for id in ["anthropic/claude-opus-5-5", "anthropic/claude-sonnet-5-5"] {
+            defaults.set(id, forKey: ReviewSettings.modelKey)
+            let selected = ReviewSettings.selectedModel(in: defaults)
+            #expect(selected.id == id)
+            #expect(LLMCatalog.readiness(of: selected, hasKey: { $0 == .anthropic }) == .ready)
         }
     }
 

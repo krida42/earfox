@@ -23,10 +23,14 @@ nonisolated enum LLMCatalog {
     static let models: [LLMModel] = [
         LLMModel(provider: .anthropic, modelID: "claude-opus-5-5", displayName: "Claude Opus 5.5",
                  detail: String(localized: "Le plus fiable")),
+        LLMModel(provider: .anthropic, modelID: "claude-opus-5-6", displayName: "Claude Opus 5.6",
+                 detail: String(localized: "Plus récent que le 5.5, au même prix")),
         LLMModel(provider: .anthropic, modelID: "claude-fable-5-2", displayName: "Claude Fable 5.2",
                  detail: String(localized: "Le plus puissant, plus cher")),
         LLMModel(provider: .anthropic, modelID: "claude-sonnet-5-5", displayName: "Claude Sonnet 5.5",
                  detail: String(localized: "Presque aussi bon, plus rapide")),
+        LLMModel(provider: .anthropic, modelID: "claude-sonnet-5-6", displayName: "Claude Sonnet 5.6",
+                 detail: String(localized: "Plus récent que le 5.5, au même prix")),
         LLMModel(provider: .anthropic, modelID: "claude-haiku-5-5", displayName: "Claude Haiku 5.5",
                  detail: String(localized: "Rapide et économique")),
         // OpenAI (liste de l'API, décembre 2026) : GPT-6.2 Astra est le haut de gamme, Sol coûte quatre fois moins.
